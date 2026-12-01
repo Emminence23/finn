@@ -1,5 +1,173 @@
 {
  "announcements": {
+  "106875916": {
+   "category": "insider_trading",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "Resilient Asset Management proposes to sell up to 1.98 percent shareholding in Paytm via block market trade."
+  },
+  "106875782": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 75,
+   "summary": "Tata Steel updated open offer details regarding transaction terms revision for APL Apollo Tubes."
+  },
+  "106875779": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 75,
+   "summary": "Tata Steel terminated the share purchase agreement entered on November 22, 2026 for Tata Steel Colors."
+  },
+  "106875760": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 60,
+   "summary": "Tata Steel issued press release on revising transaction terms for APL Apollo Tubes."
+  },
+  "106875752": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 75,
+   "summary": "Tata Steel terminated the business transfer agreement entered on November 22, 2026 with APL Apollo Tubes."
+  },
+  "106875708": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 75,
+   "summary": "Tata Steel amended the share purchase agreement executed with S Gupta Holding and APL Apollo Tubes."
+  },
+  "106875696": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 75,
+   "summary": "Tata Steel board outcome details revisions to the APL Apollo Tubes transaction and agreement terminations."
+  },
+  "106875664": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Change in Corporate Office Address of Registrar and Share Transfer Agent of Meesho Limited ( the Company )"
+  },
+  "106875589": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "NSE Sustainability Ratings assigned Eternal Limited an ESG rating of 77.00 for FY 2026."
+  },
+  "106875584": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Deputy Commissioner of State Tax levied a penalty of Rs. 1.40 crore on Reliance Industries under GST."
+  },
+  "106875571": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Intimation of Schedule of Analyst / Institutional Investor Meeting under the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended"
+  },
+  "106875567": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "NSE Sustainability Ratings independently assigned Vodafone Idea an ESG rating of 68 for FY 2026."
+  },
+  "106875396": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Persistent Systems launched a Forward Deployed Engineering program integrated with Microsoft Foundry for enterprise agentic AI."
+  },
+  "106875360": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Tata Motors Passenger Vehicles sold 62,158 cars and SUVs in November 2026, up 5% year-on-year."
+  },
+  "106875245": {
+   "category": "management_change",
+   "category_source": "llm",
+   "materiality": 20,
+   "summary": "Raghav Agarwal, CEO of Dabur International FZE, is retiring on March 31, 2027, and Sachin Budhraja takes charge."
+  },
+  "106875240": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Sesa Care Bangladesh Private Limited became a wholly-owned subsidiary of Dabur India Limited following an amalgamation scheme."
+  },
+  "106875138": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 574558  Shares"
+  },
+  "106875135": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "L&T secured mega orders from GRSE for the construction of two Next Generation Corvettes for the Indian Navy."
+  },
+  "106875118": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Amendment to AOA/MOA of the company"
+  },
+  "106875036": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "The scheme of amalgamation between Sesa Care Private Limited and Dabur India Limited became effective on December 1, 2026."
+  },
+  "106874987": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Dabur India updated the list of Key Managerial Personnel authorized to determine event materiality."
+  },
+  "106874777": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "KFin Technologies Limited, registrar and transfer agent for Jio Financial Services, shifted its corporate office address."
+  },
+  "106874756": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "KFin Technologies, registrar and transfer agent for Reliance Industries, shifted its corporate office address."
+  },
+  "106874671": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 65,
+   "summary": "Srinivasan Vaidyanathan superannuated as CFO of HDFC Bank, and Puneet Sharma assumed the role on December 1, 2026."
+  },
+  "106874645": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of participation in investor group meeting"
+  },
+  "106874607": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106874488": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Mathan Babu Kasilingam appointed as Group Chief Resilience and Information Security Officer effective November 30, 2026."
+  },
+  "106874377": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "Registrar and Share Transfer Agent KFin Technologies Limited shifted its corporate office address effective December 1, 2026."
+  },
   "106874195": {
    "category": "management_change",
    "category_source": "rules",
@@ -3113,102 +3281,6 @@
    "category_source": "llm",
    "materiality": 50,
    "summary": "Anup Bagchi resigned as MD & CEO of ICICI Life, with Sidharatha Mishra appointed as successor."
-  },
-  "106805792": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Board approved raising capital up to Rs. 11,700 crore via QIP and Rs. 5,800 crore via preferential warrants."
-  },
-  "106805791": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Board approved raising capital up to Rs. 11,700 crore via QIP and Rs. 5,800 crore via preferential warrants."
-  },
-  "106805785": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 85,
-   "summary": "Board approved raising capital up to Rs. 11,700 crore via QIP and Rs. 5,800 crore via preferential warrants."
-  },
-  "106805688": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 70,
-   "summary": "TCS reached an agreement to transition Best Buy's Global Capability Center in India to TCS."
-  },
-  "106805657": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 60,
-   "summary": "NCLT approved the scheme of amalgamation of Rujuvalika Investments Limited into Tata Steel Limited."
-  },
-  "106805654": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 10,
-   "summary": "NCLT approved the scheme of amalgamation of Rujuvalika Investments Limited into Tata Steel Limited."
-  },
-  "106805600": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
-  },
-  "106805372": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "TCS executed an agreement to acquire 100% partnership interest in BBY Services India LLP."
-  },
-  "106805363": {
-   "category": "M&A",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "TCS executed an agreement to acquire 100% partnership interest in BBY Services India LLP."
-  },
-  "106805308": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 95,
-   "summary": "RBI approved the appointment of Anup Bagchi as MD and CEO of HDFC Bank for three years."
-  },
-  "106805044": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Eternal Limited for informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee"
-  },
-  "106805040": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "Board approved an enabling resolution to raise up to Rs. 1,000 crores via securities issuance."
-  },
-  "106805014": {
-   "category": "litigation",
-   "category_source": "llm",
-   "materiality": 35,
-   "summary": "Received a GST demand notice amounting to Rs 229,14,35,396 from CGST authorities."
-  },
-  "106804744": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 60,
-   "summary": "Allotted 1,300,000 NCDs aggregating to Rs 13,008.61 crore on a private placement basis."
-  },
-  "106804673": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106804615": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 50,
-   "summary": "Recorded total passenger vehicle sales of 201,723 units in Q2 FY27, up 40% year-on-year."
   }
  },
  "results": {
@@ -4394,6 +4466,124 @@
   }
  },
  "people": {
+  "106875245": [
+   {
+    "name": "Raghav Agarwal",
+    "role": "CEO of Dabur International FZE",
+    "direction": "outgoing",
+    "effective_date": "2027-03-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Sachin Budhraja",
+    "role": "CEO of Dabur International FZE",
+    "direction": "incoming",
+    "effective_date": "2026-12-04",
+    "is_senior": true,
+    "bio": "Mr. Sachin joins us from Reckitt Benckiser where he was working as Regional Director – Middle East. Mr. Sachin brings over 29 Years of experience, out of which past 22 years have been with Reckitt Benckiser in various roles and geographies.",
+    "prior_roles": [
+     {
+      "company": "Reckitt Benckiser",
+      "title": "Regional Director – Middle East",
+      "start_year": 2004,
+      "end_year": 2026
+     },
+     {
+      "company": "Grafton Gourmet",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "NMC Trading",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "Godfrey Phillips",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "University",
+      "program": "B.Com"
+     },
+     {
+      "school": "University",
+      "program": "MBA"
+     }
+    ]
+   }
+  ],
+  "106874671": [
+   {
+    "name": "Srinivasan Vaidyanathan",
+    "role": "Chief Financial Officer",
+    "direction": "outgoing",
+    "effective_date": "2026-11-30",
+    "is_senior": true,
+    "bio": "Superannuated from the services of the Bank with effect from the close of business hours on November 30, 2026 and accordingly has ceased to be the Chief Financial Officer, a Senior Management Person and a Key Managerial Person.",
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Puneet Sharma",
+    "role": "Chief Financial Officer",
+    "direction": "incoming",
+    "effective_date": "2026-12-01",
+    "is_senior": true,
+    "bio": "Assume the position of Chief Financial Officer of the Bank in place of Mr. Vaidyanathan, effective December 1, 2026 and accordingly be a Key Managerial Personnel.",
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106874488": [
+   {
+    "name": "Mathan Babu Kasilingam",
+    "role": "Group Chief Resilience and Information Security Officer",
+    "direction": "incoming",
+    "effective_date": "2026-11-30",
+    "is_senior": true,
+    "bio": "Shri Mathan Babu Kasilingam is a seasoned cybersecurity leader with 25+ years of experience across financial services, payments, telecommunications and technology. He is joining us from Vodafone Idea Limited where he was appointed as the Chief Technology Security Officer & Data Privacy Officer.",
+    "prior_roles": [
+     {
+      "company": "Vodafone Idea Limited",
+      "title": "Chief Technology Security Officer & Data Privacy Officer",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "NPCI",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "HDFC Bank",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "MIT",
+      "program": "Post Graduate Degree in Cyber Security"
+     },
+     {
+      "school": "Madras University",
+      "program": "Bachelor of Engineering"
+     }
+    ]
+   }
+  ],
   "106874195": [
    {
     "name": "Rohit Bhagat",
