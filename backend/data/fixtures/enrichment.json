@@ -1,5 +1,83 @@
 {
  "announcements": {
+  "106877134": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Sandeep Bhattacharya, Vice President - Financial Control & Business Analytics, resigned effective December 2, 2026."
+  },
+  "106877104": {
+   "category": "credit_rating",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "ICRA assigned [ICRA] A - (Stable) rating to non-convertible debentures worth Rs. 5,000 Crore."
+  },
+  "106877101": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Sandeep Bhattacharya, Vice President - Financial Control & Business Analytics, resigned effective December 2, 2026."
+  },
+  "106877090": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106877066": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Launched an enterprise AI platform named Ether for internal use and external enterprise customers."
+  },
+  "106877062": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Sandeep Bhattacharya, Vice President - Financial Control & Business Analytics, resigned effective December 2, 2026."
+  },
+  "106876995": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Allotted 1,91,338 equity shares via ESOPs, and Resilient completed a block trade reducing its stake to 5.21%."
+  },
+  "106876988": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Allotment of 1,91,338 equity shares pursuant to exercise of stock options under One 97 Employees Stock Option Schemes"
+  },
+  "106876884": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication"
+  },
+  "106876794": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Received a voluntary ESG rating of 81 with a leader category from NSE Sustainability Ratings & Analytics Ltd."
+  },
+  "106876787": {
+   "category": "fund_raise",
+   "category_source": "llm",
+   "materiality": 50,
+   "summary": "Received final approvals from India INX and NSE IX for a USD 5 billion Euro Medium Term Note Programme."
+  },
+  "106876667": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account"
+  },
+  "106876480": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "Secured a major EPC order from BIAL for Phase-II of Terminal 2 at Bengaluru Airport."
+  },
   "106875916": {
    "category": "insider_trading",
    "category_source": "llm",
@@ -3269,18 +3347,6 @@
    "category_source": "rules",
    "materiality": 3,
    "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Allotment of 4,99,877 equity shares pursuant to exercise of stock options under One 97 Employees Stock Option Scheme 2019"
-  },
-  "106806144": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 400000 securities pursuant to ESOP/ESPS at its meeting held on October 02, 2026"
-  },
-  "106806060": {
-   "category": "management_change",
-   "category_source": "llm",
-   "materiality": 50,
-   "summary": "Anup Bagchi resigned as MD & CEO of ICICI Life, with Sidharatha Mishra appointed as successor."
   }
  },
  "results": {
@@ -4466,6 +4532,42 @@
   }
  },
  "people": {
+  "106877134": [
+   {
+    "name": "Sandeep Bhattacharya",
+    "role": "Vice President - Financial Control & Business Analytics",
+    "direction": "outgoing",
+    "effective_date": "2026-12-02",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106877101": [
+   {
+    "name": "Sandeep Bhattacharya",
+    "role": "Vice President - Financial Control & Business Analytics",
+    "direction": "outgoing",
+    "effective_date": "2026-12-02",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106877062": [
+   {
+    "name": "Sandeep Bhattacharya",
+    "role": "Vice President - Financial Control & Business Analytics",
+    "direction": "outgoing",
+    "effective_date": "2026-12-02",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
   "106875245": [
    {
     "name": "Raghav Agarwal",

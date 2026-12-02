@@ -2,12 +2,12 @@
  "name": "Tata Steel Ltd",
  "about": "Tata Steel Ltd is Asia's first integrated private steel company setup in 1907. [1] The company has presence across the entire value chain of steel manufacturing from mining and processing iron ore and coal to producing and distributing finished products. [2] The company has a target to increase domestic steelmaking capacity to 30 MnTPA by 2025. [3]",
  "top_ratios": {
-  "Market Cap": "₹ 2,03,691 Cr.",
-  "Current Price": "₹ 163",
+  "Market Cap": "₹ 2,01,484 Cr.",
+  "Current Price": "₹ 161",
   "High / Low": "₹ 224 / 157",
-  "Stock P/E": "17.2",
+  "Stock P/E": "17.0",
   "Book Value": "₹ 83.1",
-  "Dividend Yield": "2.45 %",
+  "Dividend Yield": "2.48 %",
   "ROCE": "12.5 %",
   "ROE": "11.7 %",
   "Face Value": "₹ 1.00"
@@ -904,27 +904,33 @@
   },
   {
    "kind": "transcript",
-   "period": "2026-11",
-   "label": "Nov 2026",
+   "period": "2026-12",
+   "label": "Dec 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=eeedbcb3-2b63-4718-b5b7-b498eedf2b4e.pdf"
   },
   {
    "kind": "ppt",
-   "period": "2026-11",
-   "label": "Nov 2026",
+   "period": "2026-12",
+   "label": "Dec 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=60bf73b2-f86e-42e5-a0aa-22f361c13e57.pdf"
   },
   {
    "kind": "recording",
-   "period": "2026-11",
-   "label": "Nov 2026",
-   "url": "https://www.youtube.com/watch?v=ObB5CVe8KeA"
+   "period": "2026-12",
+   "label": "Dec 2026",
+   "url": "https://www.youtube.com/watch?v=8crYjhcxopE"
   },
   {
    "kind": "ppt",
    "period": "2026-11",
    "label": "Nov 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a739d21-7ea5-4c1a-b220-45f77e240c2e.pdf"
+  },
+  {
+   "kind": "recording",
+   "period": "2026-11",
+   "label": "Nov 2026",
+   "url": "https://www.youtube.com/watch?v=ObB5CVe8KeA"
   },
   {
    "kind": "ppt",
@@ -1326,19 +1332,13 @@
    "kind": "ppt",
    "period": "2019-08",
    "label": "Aug 2019",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d6cd176e-c72e-4824-b3fe-6070091fcefe.pdf"
+  },
+  {
+   "kind": "ppt",
+   "period": "2019-08",
+   "label": "Aug 2019",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=11b727f3-3c9f-48f5-9e01-063e30f15602.pdf"
-  },
-  {
-   "kind": "ppt",
-   "period": "2019-08",
-   "label": "Aug 2019",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=30ed54d1-7265-4fe5-a1ba-062291fa752f.pdf"
-  },
-  {
-   "kind": "ppt",
-   "period": "2019-08",
-   "label": "Aug 2019",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d553f629-a7d2-4381-ba45-282230866c2e.pdf"
   },
   {
    "kind": "ppt",
@@ -1350,7 +1350,13 @@
    "kind": "ppt",
    "period": "2019-08",
    "label": "Aug 2019",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d6cd176e-c72e-4824-b3fe-6070091fcefe.pdf"
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d553f629-a7d2-4381-ba45-282230866c2e.pdf"
+  },
+  {
+   "kind": "ppt",
+   "period": "2019-08",
+   "label": "Aug 2019",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=30ed54d1-7265-4fe5-a1ba-062291fa752f.pdf"
   },
   {
    "kind": "ppt",
