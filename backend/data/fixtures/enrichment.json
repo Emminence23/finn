@@ -1,5 +1,17 @@
 {
  "announcements": {
+  "106879676": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 35,
+   "summary": "MCA sanctioned amalgamation of step-down subsidiary Nova Surface-Care into subsidiary Harind Chemicals, effective 5th December 2026."
+  },
+  "106879647": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Analyst(s)/Investor(s) meet"
+  },
   "106879256": {
    "category": "unclassified",
    "category_source": "rules",
@@ -3293,102 +3305,6 @@
    "category_source": "llm",
    "materiality": 70,
    "summary": "Secured a Limited Notice to Proceed for the 1,600 MW Chandrapura thermal power plant main plant package."
-  },
-  "106808954": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 50,
-   "summary": "Approved an investment of up to ₹50 crores in Retail Pulse Labs Private Limited as part of an acquisition."
-  },
-  "106808939": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "The Amendment to AOA/MOA of the company"
-  },
-  "106808935": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Voting results of  Extraordinary General Meeting held on October 05, 2026"
-  },
-  "106808892": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "The Company will hold a conference with investors on 29th October 2026 at 5 p.m. IST.on the business and financial performance of the Company for the quarter and half year ended 30th September 2026"
-  },
-  "106808882": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Persistent Systems Limited has submitted the Exchange a copy Srutinizers report of  Extraordinary General Meeting held on October 05, 2026"
-  },
-  "106808837": {
-   "category": "dividend",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Record date for the purpose of Dividend  is 04-Nov-2026"
-  },
-  "106808824": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 15,
-   "summary": "Board meeting on October 29, 2026, to consider Q2 financial results and interim dividend."
-  },
-  "106808768": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended 30th September 2026"
-  },
-  "106808719": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "Q2 FY27 domestic business grew 22% YoY, with jewellery up 21% and watches up 30%."
-  },
-  "106808570": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106808505": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106808336": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 30,
-   "summary": "SIAM report shows Q2 FY27 production, domestic sales, and export figures across vehicle models."
-  },
-  "106808275": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 10,150  Shares"
-  },
-  "106808155": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Dabur reported steady Q2 FY27 demand trends despite volatile operating environment and inflation."
-  },
-  "106807995": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Content commerce NMV grew 152% YoY, powered by 1.6 lakh active creators over 12 months."
-  },
-  "106807925": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 202836  Shares"
   }
  },
  "results": {
