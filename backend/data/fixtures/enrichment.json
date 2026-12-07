@@ -1,5 +1,11 @@
 {
  "announcements": {
+  "106880138": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Investor Presentation"
+  },
   "106879676": {
    "category": "M&A",
    "category_source": "llm",
@@ -3227,84 +3233,6 @@
    "category_source": "rules",
    "materiality": 5,
    "summary": "Schedule of meet"
-  },
-  "106810424": {
-   "category": "litigation",
-   "category_source": "llm",
-   "materiality": 65,
-   "summary": "NCLT admitted a Section 9 IBC petition for CIRP against the company for a ₹2.79 crore operational debt."
-  },
-  "106810410": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Customs authority levied a redemption fine and penalty aggregating ₹18,74,978 for incorrect import classification."
-  },
-  "106810367": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 60,
-   "summary": "Reported provisional production volume of 6.21 million tons and delivery volume of 5.97 million tons for Tata Steel India in 2QFY27."
-  },
-  "106810362": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 10,
-   "summary": "Categorized four senior officials as Senior Management Personnel following promotions."
-  },
-  "106810343": {
-   "category": "postal_ballot",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Please find enclosed the Postal Ballot Notice dated 7th September 2026 together with the Explanatory Statement being sent to the members of the Company seeking their approval for appointment of Mr. Leo Puri as an Independent Director of the Company for a term of five consecutive years commencing from 7th September 2026 to 6th September 2031"
-  },
-  "106810260": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "BSE and NSE granted No-Objection for reclassifying Mrs. Ratanben Premji Gogri from promoter group to public category."
-  },
-  "106810209": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106810179": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018 for the quarter ended September 30, 2026"
-  },
-  "106809912": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Notice of Extraordinary General Meeting to be held on October 31, 2026"
-  },
-  "106809813": {
-   "category": "postal_ballot",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Notice of Postal Ballot"
-  },
-  "106809752": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Newspaper Publication of notice to shareholders"
-  },
-  "106809293": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106809242": {
-   "category": "capex",
-   "category_source": "llm",
-   "materiality": 70,
-   "summary": "Secured a Limited Notice to Proceed for the 1,600 MW Chandrapura thermal power plant main plant package."
   }
  },
  "results": {
@@ -6328,90 +6256,6 @@
     "effective_date": "2026-10-14",
     "is_senior": true,
     "bio": null,
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106810362": [
-   {
-    "name": "C Jayakumar",
-    "role": "Senior Vice President & Head - Corporate Human Resources",
-    "direction": "incoming",
-    "effective_date": "2026-07-01",
-    "is_senior": true,
-    "bio": "Dr. C. Jayakumar is a distinguished HR leader with over 38 years of rich and diverse experience in strategic HRM & organizational transformation. As the CHRO of L&T Ltd., he has played a pivotal role in shaping the people agenda of one of India's top conglomerates.",
-    "prior_roles": [],
-    "education": [
-     {
-      "school": "LBS",
-      "program": null
-     },
-     {
-      "school": "NTL Institute of Advanced Behavioural Sciences, USA",
-      "program": "Organizational Development"
-     }
-    ]
-   },
-   {
-    "name": "Suresh Kumar Narang",
-    "role": "Senior Vice President & IC Head - CarbonLite Solutions IC & Chief Executive – LMB",
-    "direction": "incoming",
-    "effective_date": "2026-07-01",
-    "is_senior": true,
-    "bio": "Mr. Suresh Kumar Narang, Sr. Vice President & Head – L&T Energy-CarbonLite Solutions, has over four decades of experience across the power sector, spanning thermal power project design, EPC execution, operations, commercial management, coal mining, and consulting.",
-    "prior_roles": [
-     {
-      "company": "Nabha Power Ltd",
-      "title": "Chief Executive",
-      "start_year": 2021,
-      "end_year": 2026
-     }
-    ],
-    "education": [
-     {
-      "school": "Punjab Engineering College",
-      "program": "Electrical Engineering"
-     },
-     {
-      "school": "London Business School",
-      "program": "executive leadership programmes"
-     },
-     {
-      "school": "Harvard Business School",
-      "program": "executive leadership programmes"
-     },
-     {
-      "school": "IIM Ahmedabad",
-      "program": "executive leadership programmes"
-     }
-    ]
-   },
-   {
-    "name": "S Ramkumar",
-    "role": "Senior Vice President & IC Head - Transportation Infrastructure IC",
-    "direction": "incoming",
-    "effective_date": "2026-07-01",
-    "is_senior": true,
-    "bio": "Mr. S. Ramkumar is an Electrical Engineer from NIT Durgapur and an alumnus of the London Business School Senior Executive Programme. With over three decades at Larsen & Toubro, he currently heads the Transportation Infrastructure Division.",
-    "prior_roles": [],
-    "education": [
-     {
-      "school": "NIT Durgapur",
-      "program": "Electrical Engineering"
-     },
-     {
-      "school": "London Business School",
-      "program": "Senior Executive Programme"
-     }
-    ]
-   },
-   {
-    "name": "Sriraman T",
-    "role": "Senior Vice President & IC Head - Residential, Commercial Buildings & Factories IC",
-    "direction": "incoming",
-    "effective_date": "2026-07-01",
-    "is_senior": true,
-    "bio": "Mr. T. Sriraman joined L&T as a Graduate Engineer Trainee in 1992 and has over 34 years of experience across diverse functions and business verticals within L&T Construction. His areas of expertise include project execution, contracts, procurement, business development, and business strategy.",
     "prior_roles": [],
     "education": []
    }

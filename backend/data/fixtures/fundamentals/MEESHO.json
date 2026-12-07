@@ -2,8 +2,8 @@
  "name": "Meesho Ltd",
  "about": "The Company is an app-based marketplace that is operated under the brand of Meesho that connects sellers and end consumers. Its offerings span categories including fashion, accessories, electronics, home and kitchen items, health, and fitness equipment, and office supplies. [1]",
  "top_ratios": {
-  "Market Cap": "₹ 1,24,455 Cr.",
-  "Current Price": "₹ 269",
+  "Market Cap": "₹ 1,24,130 Cr.",
+  "Current Price": "₹ 268",
   "High / Low": "₹ 276 / 126",
   "Stock P/E": "",
   "Book Value": "₹ 9.09",
@@ -515,14 +515,20 @@
   },
   {
    "kind": "transcript",
-   "period": "2026-11",
-   "label": "Nov 2026",
+   "period": "2026-12",
+   "label": "Dec 2026",
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cdf309c6-e0c4-4bc7-bde1-4a1a2c93b5ef.pdf"
   },
   {
+   "kind": "ppt",
+   "period": "2026-12",
+   "label": "Dec 2026",
+   "url": "https://static-assets.meesho.com/investor-relations/1793188437561/Q2ShareholdersLetter.pdf"
+  },
+  {
    "kind": "recording",
-   "period": "2026-11",
-   "label": "Nov 2026",
+   "period": "2026-10",
+   "label": "Oct 2026",
    "url": "https://static-assets.meesho.com/investor-relations/1793204353839/Q2EarningsCallReplay.mp3"
   },
   {

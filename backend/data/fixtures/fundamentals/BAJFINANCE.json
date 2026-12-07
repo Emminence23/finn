@@ -2,10 +2,10 @@
  "name": "Bajaj Finance Ltd",
  "about": "Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124)",
  "top_ratios": {
-  "Market Cap": "₹ 6,72,887 Cr.",
-  "Current Price": "₹ 1,060",
+  "Market Cap": "₹ 6,89,067 Cr.",
+  "Current Price": "₹ 1,086",
   "High / Low": "₹ 1,178 / 788",
-  "Stock P/E": "30.8",
+  "Stock P/E": "31.6",
   "Book Value": "₹ 198",
   "Dividend Yield": "0.51 %",
   "ROCE": "10.9 %",
@@ -849,6 +849,12 @@
    "url": "https://www.bseindia.com/bseplus/AnnualReport/500034/5000340312.pdf"
   },
   {
+   "kind": "ppt",
+   "period": "2026-12",
+   "label": "Dec 2026",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf"
+  },
+  {
    "kind": "transcript",
    "period": "2026-10",
    "label": "Oct 2026",
@@ -1053,18 +1059,6 @@
    "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=197038f8-bef4-4c03-9020-6cd12fcb3472.pdf"
   },
   {
-   "kind": "ppt",
-   "period": "2024-04",
-   "label": "Apr 2024",
-   "url": "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/bajaj-finance-investor-presentation-q4-fy24-finalpdf?scl=1&fmt=pdf"
-  },
-  {
-   "kind": "recording",
-   "period": "2024-04",
-   "label": "Apr 2024",
-   "url": "https://www.aboutbajajfinserv.com/content/dam/bajajfinserv/web/in/en/global/document/corporate/bfl-new/bfl-investor-relations/investor-presentation/finance-investor-relations-quarterly-earnings-conference-call/quarterly-earnings-call-2023-24/bfl-ip-q4-fy24.mp3"
-  },
-  {
    "kind": "transcript",
    "period": "2024-04",
    "label": "Apr 2024",
@@ -1074,13 +1068,25 @@
    "kind": "ppt",
    "period": "2024-04",
    "label": "Apr 2024",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e0f1f368-0789-4d62-9fd8-92ac57c452f0.pdf"
+   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_25042024175108_InvestorPresentation.pdf"
   },
   {
    "kind": "ppt",
    "period": "2024-04",
    "label": "Apr 2024",
-   "url": "https://nsearchives.nseindia.com/corporate/BAJFINANCE_25042024175108_InvestorPresentation.pdf"
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e0f1f368-0789-4d62-9fd8-92ac57c452f0.pdf"
+  },
+  {
+   "kind": "recording",
+   "period": "2024-04",
+   "label": "Apr 2024",
+   "url": "https://www.aboutbajajfinserv.com/content/dam/bajajfinserv/web/in/en/global/document/corporate/bfl-new/bfl-investor-relations/investor-presentation/finance-investor-relations-quarterly-earnings-conference-call/quarterly-earnings-call-2023-24/bfl-ip-q4-fy24.mp3"
+  },
+  {
+   "kind": "ppt",
+   "period": "2024-04",
+   "label": "Apr 2024",
+   "url": "https://cms-assets.bajajfinserv.in/is/content/bajajfinance/bajaj-finance-investor-presentation-q4-fy24-finalpdf?scl=1&fmt=pdf"
   },
   {
    "kind": "transcript",
