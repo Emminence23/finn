@@ -1,5 +1,77 @@
 {
  "announcements": {
+  "106881348": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 65,
+   "summary": "Subsidiary formed joint venture with Torrent Power Limited, which will hold a 49% stake by investing Rs 129.72 crores."
+  },
+  "106881155": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 15,
+   "summary": "TCS selected as the first systems integrator to bring Mistral's Crash Dynamics model to global auto-makers."
+  },
+  "106881132": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 623341  Shares"
+  },
+  "106881061": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 20,
+   "summary": "Secured orders for constructing residential projects in Thane and Mumbai's eastern suburbs."
+  },
+  "106880793": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 60,
+   "summary": "Senior management member Rakesh Singh resigned, effective February 28, 2027."
+  },
+  "106880759": {
+   "category": "earnings_call",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Link of Audio Recording"
+  },
+  "106880720": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Reconstituted board committees following director resignations."
+  },
+  "106880488": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Redemption of Commercial Paper"
+  },
+  "106880480": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106880392": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Analyst(s)/Investor(s) meet"
+  },
+  "106880382": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Vinod Venugopal resigned as VP and Head of Vigilance due to personal circumstances."
+  },
+  "106880332": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Vinod Venugopal ceased to be Head of Vigilance Department and Senior Management Personnel from December 7, 2026."
+  },
   "106880138": {
    "category": "investor_meetings",
    "category_source": "rules",
@@ -3113,126 +3185,6 @@
    "category_source": "llm",
    "materiality": 10,
    "summary": "TCS stated that the US PERM suspension will not impact its workforce strategy as its US PERM applications were in single digits."
-  },
-  "106811801": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106811730": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations 2018 for the quarter ended September 30, 2026"
-  },
-  "106811729": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Polycab India filed an appeal before NCLAT against the NCLT order admitting the CIRP petition for an alleged operational debt of Rs 2.79 crore."
-  },
-  "106811644": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Polycab India provided details regarding the NCLT admission of a CIRP petition by Asier Metals for an operational debt of Rs 2.79 crore."
-  },
-  "106811502": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 80255  Shares"
-  },
-  "106811494": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106811462": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018, for the quarter ended September 30, 2026, received from 3i Infotech Limited, Registrar to an Issue and Share Transfer Agent for bonds /debentures of the Bank"
-  },
-  "106811431": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of SEBI (Depositories and Participants) Regulations, 2018, for the quarter ended September 30, 2026 received from Kfin Technologies Limited, Registrar to an Issue and Share Transfer Agent for equity shares of the Bank"
-  },
-  "106811411": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Corrigendum to our earlier letter under Ref. no. NSE & BSE / 2026-27 / 143 dated September 30, 2026"
-  },
-  "106811261": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018, for the quarter ended September 30, 2026"
-  },
-  "106811243": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "'Redemption of Commercial Paper'"
-  },
-  "106811194": {
-   "category": "dividend",
-   "category_source": "llm",
-   "materiality": 40,
-   "summary": "TCS declared a second interim dividend of INR 12 per share, payable on October 30, 2026, with a record date of October 14, 2026."
-  },
-  "106811193": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Q2 revenue at ₹73,188 crore, net profit at ₹13,884 crore, and second interim dividend of ₹12 declared."
-  },
-  "106811188": {
-   "category": "dividend",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Board of Directors at its meeting held on October 8, 2026, declared Interim Dividend of Rs. 12 per equity share"
-  },
-  "106811186": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Reported Q2 consolidated revenue of ₹73,188 crore and net profit of ₹13,884 crore with a ₹12 interim dividend."
-  },
-  "106811137": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Please find enclosed newspaper advertisement published on 8th October 2026 informing about the resolution proposed to be passed through Postal Ballot and details relating to e-Voting facility"
-  },
-  "106811001": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106810912": {
-   "category": "postal_ballot",
-   "category_source": "llm",
-   "materiality": 5,
-   "summary": "Published newspaper advertisement confirming the dispatch of Postal Ballot Notice dated October 1, 2026."
-  },
-  "106810906": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106810636": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
   }
  },
  "results": {
@@ -4356,68 +4308,55 @@
     }
    },
    "source": "results filing"
-  },
-  "106811186": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 25.7,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 73188.0,
-     "prev": 72275.0,
-     "year_ago": 65799.0,
-     "qoq": 1.3,
-     "yoy": 11.2,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 18815.0,
-     "prev": 17888.0,
-     "year_ago": 16843.0,
-     "qoq": 5.2,
-     "yoy": 11.7,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 18638.0,
-     "prev": 17944.0,
-     "year_ago": 16068.0,
-     "qoq": 3.9,
-     "yoy": 16.0,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 13934.0,
-     "prev": 13420.0,
-     "year_ago": 12131.0,
-     "qoq": 3.8,
-     "yoy": 14.9,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.0,
-     "pbt": 0.0,
-     "pat": 0.0
-    }
-   },
-   "source": "results filing"
   }
  },
  "people": {
+  "106880793": [
+   {
+    "name": "Rakesh Singh",
+    "role": "Senior Management",
+    "direction": "outgoing",
+    "effective_date": "2027-02-28",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106880382": [
+   {
+    "name": "Sumitha Nandakumar",
+    "role": "Executive Director",
+    "direction": "outgoing",
+    "effective_date": "2026-09-09",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106880332": [
+   {
+    "name": "Vinod Venugopal",
+    "role": "Head of Vigilance Department",
+    "direction": "outgoing",
+    "effective_date": "2026-12-07",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Sumitha Nandakumar",
+    "role": "Executive Director",
+    "direction": "incoming",
+    "effective_date": null,
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
   "106877134": [
    {
     "name": "Sandeep Bhattacharya",
