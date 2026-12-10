@@ -1,5 +1,65 @@
 {
  "announcements": {
+  "106884053": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Eternal Limited received an ESG rating of 79.00, grade B+, very good, for FY 2026."
+  },
+  "106884003": {
+   "category": "fund_raise",
+   "category_source": "llm",
+   "materiality": 50,
+   "summary": "ICICI Bank priced USD 60 million senior unsecured floating rate notes under its global medium term note programme."
+  },
+  "106883845": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "'Update on participation in the investor conference held on 10th December 2026'"
+  },
+  "106883764": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 60,
+   "summary": "Mr. Sidharth Ananthakrishnan was appointed as Chief Human Resources Officer and Senior Management Personnel of Meesho Limited."
+  },
+  "106883683": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Asian Paints received an independent ESG rating of 75 in the very good category from CFC Finlease."
+  },
+  "106883531": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication"
+  },
+  "106883527": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "TCS was selected by Agfa to support the AI-led transformation of its global IT operations across 85+ sites."
+  },
+  "106883207": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Grant of 102925  Options"
+  },
+  "106883206": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 1053894  Shares"
+  },
+  "106882984": {
+   "category": "postal_ballot",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Voting results"
+  },
   "106882890": {
    "category": "M&A",
    "category_source": "rules",
@@ -3137,30 +3197,6 @@
    "category_source": "rules",
    "materiality": 30,
    "summary": "Mega Blockbuster Sale opened with approximately 75 percent year-on-year growth in Day 1 orders."
-  },
-  "106813708": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
-  },
-  "106813660": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106813653": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106813631": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
   }
  },
  "results": {
@@ -4287,6 +4323,30 @@
   }
  },
  "people": {
+  "106883764": [
+   {
+    "name": "Sidharth Ananthakrishnan",
+    "role": "Chief Human Resources Officer",
+    "direction": "incoming",
+    "effective_date": "2026-12-10",
+    "is_senior": true,
+    "bio": "Mr. Sidharth Ananthakrishnan is an HR professional with about 17 years of experience across HR leadership, HR consulting and technology, and holds a Post Graduate Diploma in Human Resource Management (PGDHRM) from XLRI Jamshedpur.",
+    "prior_roles": [
+     {
+      "company": "Meesho Limited",
+      "title": "Senior Director – Human Resources",
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "XLRI Jamshedpur",
+      "program": "Post Graduate Diploma in Human Resource Management (PGDHRM)"
+     }
+    ]
+   }
+  ],
   "106880793": [
    {
     "name": "Rakesh Singh",
