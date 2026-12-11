@@ -1,5 +1,59 @@
 {
  "announcements": {
+  "106885140": {
+   "category": "fund_raise",
+   "category_source": "llm",
+   "materiality": 65,
+   "summary": "Titan finalized issuing 2,50,000 NCDs aggregating to Rs 2,500 crore on a private placement basis."
+  },
+  "106884958": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "CFC Finlease voluntarily assigned Vodafone Idea an ESG rating of 70 under Good Category for FY 2026."
+  },
+  "106884888": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Jindal India Power filed a petition challenging the arbitral award passed in favor of BHEL."
+  },
+  "106884853": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "BHEL signed a contract with Dangote Projects Free Zone Enterprise for gas turbine generator packages in Nigeria and Ethiopia."
+  },
+  "106884839": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106884613": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 90,
+   "summary": "RIL and Government of India amicably resolved the KG-D6 gas migration dispute for Rs 16,371 crore."
+  },
+  "106884602": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 90,
+   "summary": "RIL agreed to pay Rs 16,371 crore to settle the KG-D6 gas migration dispute with the government."
+  },
+  "106884553": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 265199  Shares"
+  },
+  "106884302": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Redemption of Commercial Paper"
+  },
   "106884053": {
    "category": "unclassified",
    "category_source": "rules",
