@@ -1,5 +1,77 @@
 {
  "announcements": {
+  "106886700": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 75,
+   "summary": "NCLT Cuttack Bench approved the amalgamation of Neelachal Ispat Nigam Limited with Tata Steel Limited."
+  },
+  "106886699": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 75,
+   "summary": "NCLT Cuttack Bench approved the amalgamation of Neelachal Ispat Nigam Limited with Tata Steel Limited."
+  },
+  "106886671": {
+   "category": "fund_raise",
+   "category_source": "rules",
+   "materiality": 70,
+   "summary": "Allotted non-convertible debentures aggregating to Rs 2,275 crores in three series on private placement basis."
+  },
+  "106886669": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 65,
+   "summary": "NVIDIA acquired a 14.04% stake in LTN Compute Private Limited, a subsidiary of Larsen & Toubro Limited."
+  },
+  "106886667": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 50,
+   "summary": "Appointed Mr. N. Srinivasan as Group Head - Operations, ATM and Administration effective January 1, 2027."
+  },
+  "106886652": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Granted 1,24,040 stock options and restricted stock units to eligible employees under the ESOP scheme."
+  },
+  "106886586": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "Acquired 1,67,50,229 equity shares representing 11% of Happiest Minds Technologies Limited."
+  },
+  "106886511": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 10,
+   "summary": "Published a presentation on enterprise cyber resilience and cryptographic transformation."
+  },
+  "106886488": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106886485": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Incorporated Dabur Middle East as a wholly owned step-down subsidiary in Saudi Arabia."
+  },
+  "106886184": {
+   "category": "credit_rating",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Assigned an ESG credit rating of 69, Grade B under the Good category by CFC Finlease Private Limited."
+  },
+  "106886046": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 20,
+   "summary": "TCS launched its tenth Gemini Experience Center globally in London to accelerate agentic AI transformation."
+  },
   "106885140": {
    "category": "fund_raise",
    "category_source": "llm",
@@ -3083,72 +3155,6 @@
    "category_source": "llm",
    "materiality": 15,
    "summary": "TCS launched the Industrial Intelligence Foundry to accelerate AI-led autonomy and engineering in industrial enterprises."
-  },
-  "106817804": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 80,
-   "summary": "Jio Platforms announced an IPO price band of Rs 1,065 to Rs 1,119 per share with an employee discount of Rs 54."
-  },
-  "106817794": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106817653": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 85,
-   "summary": "Jio Platforms filed its Red Herring Prospectus for an IPO opening on October 21, 2026."
-  },
-  "106817423": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Newspaper advertisement published on 14th October 2026 regarding intimation to the shareholders about opening of another Special Window by SEBI for Transfer and Dematerialisation of Physical Securities"
-  },
-  "106817395": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "The earnings conference call for investors and analysts on Tuesday, October 27, 2026 to discuss the financial results of the Company for the quarter and half year ended September 30, 2026"
-  },
-  "106817267": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106817219": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 10,
-   "summary": "BHEL released supplementary financial and operational information for Q2 FY2027."
-  },
-  "106817124": {
-   "category": "capex",
-   "category_source": "llm",
-   "materiality": 40,
-   "summary": "BHEL approved a Rs 500 crore capex proposal for manufacturing facilities at Haridwar and a unit merger."
-  },
-  "106817112": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "BHEL approved standalone and consolidated unaudited financial results for the quarter ended September 30, 2026."
-  },
-  "106816882": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 20,
-   "summary": "MyState Limited selected TCS BaNCS Global Banking Platform to transform core banking operations following a merger."
-  },
-  "106816873": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 30,
-   "summary": "NCLAT scheduled the appeal in the Asier Metals vs Polycab India matter for early hearing on October 15, 2026."
   }
  },
  "results": {
@@ -4213,68 +4219,57 @@
     }
    },
    "source": "results filing"
-  },
-  "106817112": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 11.2,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 9300.35,
-     "prev": 7697.72,
-     "year_ago": 7511.8,
-     "qoq": 20.8,
-     "yoy": 23.8,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 1044.26,
-     "prev": 515.32,
-     "year_ago": 595.29,
-     "qoq": 102.6,
-     "yoy": 75.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 1089.07,
-     "prev": 507.7,
-     "year_ago": 499.23,
-     "qoq": 114.5,
-     "yoy": 118.1,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 820.94,
-     "prev": 376.71,
-     "year_ago": 374.89,
-     "qoq": 117.9,
-     "yoy": 119.0,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.0,
-     "pbt": 0.0,
-     "pat": -0.0
-    }
-   },
-   "source": "results filing"
   }
  },
  "people": {
+  "106886667": [
+   {
+    "name": "Gourab Roy",
+    "role": "Group Head – Operations, ATM and Administration",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "N. Srinivasan",
+    "role": "Group Head – Operations, ATM and Administration",
+    "direction": "incoming",
+    "effective_date": "2027-01-01",
+    "is_senior": true,
+    "bio": "Mr. N. Srinivasan is currently the Group Head – Lending Operations & Transaction Banking Operations at the Bank. In this role, he is responsible for lending businesses including wholesale, retail, agriculture and home loan segments.",
+    "prior_roles": [
+     {
+      "company": "Bhilai Steel Plant, Steel Authority of India Limited",
+      "title": null,
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "HDFC Bank",
+      "title": "Relationship Manager",
+      "start_year": 1996,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "Chartered Accountant",
+      "program": null
+     },
+     {
+      "school": "Cost Accountant",
+      "program": null
+     },
+     {
+      "school": "Company Secretary",
+      "program": null
+     }
+    ]
+   }
+  ],
   "106883764": [
    {
     "name": "Sidharth Ananthakrishnan",
