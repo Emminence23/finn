@@ -1,5 +1,59 @@
 {
  "announcements": {
+  "106887901": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 70,
+   "summary": "Completed disposal of entire shareholding in L&T Metro Rail Hyderabad Limited, which ceased to be a subsidiary."
+  },
+  "106887898": {
+   "category": "credit_rating",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Moody's assigned a first-time XG Issuer rating of Baa3.xg to the bank."
+  },
+  "106887866": {
+   "category": "credit_rating",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "S&P Global Ratings assigned BBB rating to USD 60 million senior unsecured floating rate notes."
+  },
+  "106887824": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Analyst(s)/Investor(s) meet"
+  },
+  "106887734": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Newspaper advertisement   Public Notice dated 15.12.2026 regarding intimation to the shareholders about opening of another Special Window by SEBI for Transfer and Dematerialisation of Physical Securities"
+  },
+  "106887661": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 50,
+   "summary": "Appointed Bharat Anand as an Additional Independent Director for four years starting December 16, 2026."
+  },
+  "106887505": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106887266": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106887091": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 174181  Shares"
+  },
   "106886700": {
    "category": "M&A",
    "category_source": "llm",
@@ -2987,174 +3041,6 @@
    "category_source": "rules",
    "materiality": 50,
    "summary": "NCLAT heard appeal in Asier Metals vs. Polycab India and reserved order."
-  },
-  "106819391": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Please find enclosed herewith the Certificate received from MUFG Intime India Private Limited (formerly Link Intime India Private Limited), Company s Registrar and Share Transfer Agent for the quarter ended 30th September 2026 certifying compliance with Regulation 74(5) of the SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106819301": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Presentation"
-  },
-  "106819299": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Audio/Video Recording of Presentation on Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026"
-  },
-  "106819278": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106819263": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Monitoring Agency Report for the quarter ended September 30, 2026"
-  },
-  "106819194": {
-   "category": "M&A",
-   "category_source": "llm",
-   "materiality": 40,
-   "summary": "Received NCLT certified order for amalgamation of Rujuvalika Investments with Tata Steel."
-  },
-  "106819181": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 1395500  Shares"
-  },
-  "106819122": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Investor Presentation"
-  },
-  "106819054": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved unaudited consolidated and standalone financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106819012": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106819001": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Newspaper clippings   Special Window for transfer and dematerialisation (demat) of physical sharesThe newspaper clippings of the advertisement on the captioned subject published today i.e., October 15, 2026 in the newspapers viz. The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records"
-  },
-  "106818788": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "Published audited financial statements for the quarter and half year ended September 30, 2026."
-  },
-  "106818777": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Non-Executive Independent Director Surojit Chatterjee resigned effective October 16, 2026."
-  },
-  "106818752": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Non-Executive Independent Director Surojit Chatterjee resigned effective October 16, 2026."
-  },
-  "106818726": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Non-Executive Independent Director Surojit Chatterjee resigned effective October 16, 2026."
-  },
-  "106818693": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Q2 FY27 revenue grew 20.0% YoY to USD 487.6M and PAT stood at INR 3,515.1M."
-  },
-  "106818679": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Investor Presentation"
-  },
-  "106818676": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106818661": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Board approved audited financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106818635": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 70,
-   "summary": "Submitted unaudited condensed financial statements for the quarter ended September 30, 2026."
-  },
-  "106818536": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 113464  Shares"
-  },
-  "106818494": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Q2 FY27 revenue rose 53% YoY to Rs 98,989 Mn and PAT rose 43% YoY to Rs 9,900 Mn."
-  },
-  "106818480": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 65,
-   "summary": "Completed acquisition of 100% partnership interest in BBY Services India LLP, making it a wholly owned subsidiary."
-  },
-  "106818462": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Reported Q2 FY27 revenue of Rs 98,989 Mn and PAT of Rs 9,900 Mn, up 53% and 43% YoY respectively."
-  },
-  "106818441": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Approved unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106818424": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Nestle India approved unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106818387": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Nestle India submitted unaudited standalone and consolidated financial results for the quarter ended September 30, 2026."
-  },
-  "106818319": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 15,
-   "summary": "TCS launched the Industrial Intelligence Foundry to accelerate AI-led autonomy and engineering in industrial enterprises."
   }
  },
  "results": {
@@ -4101,127 +3987,128 @@
     }
    },
    "source": "results filing"
-  },
-  "106818441": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 14.4,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 9898.9,
-     "prev": 8209.73,
-     "year_ago": 6477.21,
-     "qoq": 20.6,
-     "yoy": 52.8,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 1422.5,
-     "prev": 1136.2,
-     "year_ago": 1020.75,
-     "qoq": 25.2,
-     "yoy": 39.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 1306.22,
-     "prev": 1058.22,
-     "year_ago": 921.0,
-     "qoq": 23.4,
-     "yoy": 41.8,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 990.0,
-     "prev": 796.65,
-     "year_ago": 692.96,
-     "qoq": 24.3,
-     "yoy": 42.9,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": 0.0,
-     "pat": 0.0
-    }
-   },
-   "source": "results filing"
-  },
-  "106818387": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 23.5,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 6788.34,
-     "prev": 6378.18,
-     "year_ago": 5643.61,
-     "qoq": 6.4,
-     "yoy": 20.3,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 1594.63,
-     "prev": 1515.46,
-     "year_ago": 1222.71,
-     "qoq": 5.2,
-     "yoy": 30.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 1382.2,
-     "prev": 1307.95,
-     "year_ago": 1018.49,
-     "qoq": 5.7,
-     "yoy": 35.7,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 1009.61,
-     "prev": 958.68,
-     "year_ago": 743.17,
-     "qoq": 5.3,
-     "yoy": 35.9,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.0,
-     "pbt": 0.0,
-     "pat": -0.0
-    }
-   },
-   "source": "results filing"
   }
  },
  "people": {
+  "106887661": [
+   {
+    "name": "Bharat Anand",
+    "role": "Independent Director",
+    "direction": "incoming",
+    "effective_date": "2026-12-16",
+    "is_senior": true,
+    "bio": "Mr. Bharat Anand is a corporate and M&A lawyer with over two decades of experience advising boards, promoters, investors, financial sponsors and family offices on strategy, mergers and acquisitions, private equity transactions, joint ventures, corporate governance and special situations.",
+    "prior_roles": [
+     {
+      "company": "Khaitan & Co",
+      "title": "Senior leadership responsibilities",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "Max Financial Services Limited",
+      "title": "Board Member",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "JK Papers Limited",
+      "title": "Board Member",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "Sandhar Technologies Limited",
+      "title": "Board Member",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "Syrma SGS Technology",
+      "title": "Board Member",
+      "start_year": null,
+      "end_year": null
+     },
+     {
+      "company": "Rockman Industries Limited",
+      "title": "Board Member",
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "Jesus College, Cambridge University",
+      "program": "B.A. in Law"
+     },
+     {
+      "school": "Hans Raj College, Delhi University",
+      "program": "B.A. (Hons.) in Economics"
+     }
+    ]
+   },
+   {
+    "name": "Anshula Kant",
+    "role": "Independent Director",
+    "direction": "incoming",
+    "effective_date": "2027-01-01",
+    "is_senior": true,
+    "bio": "Mrs. Anshula Kant is a seasoned banking and finance professional with over four decades of experience across banking, finance, treasury, credit, risk management, regulatory compliance and stressed asset resolution.",
+    "prior_roles": [
+     {
+      "company": "World Bank Group",
+      "title": "Managing Director and Chief Financial Officer",
+      "start_year": null,
+      "end_year": 2026
+     },
+     {
+      "company": "State Bank of India",
+      "title": "Managing Director and Deputy Managing Director and Chief Financial Officer",
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": [
+     {
+      "school": "Lady Shri Ram College, University of Delhi",
+      "program": "Honours degree in Economics"
+     },
+     {
+      "school": "Delhi School of Economics",
+      "program": "Master’s degree in Economics"
+     }
+    ]
+   },
+   {
+    "name": "Shanti Lal Jain",
+    "role": "Independent Director",
+    "direction": "incoming",
+    "effective_date": "2027-03-20",
+    "is_senior": true,
+    "bio": "Mr. Shanti Lal Jain is a seasoned banking leader with over 39 years of experience across banking, industry and the regulatory sectors.",
+    "prior_roles": [
+     {
+      "company": "Indian Bank",
+      "title": "Managing Director & CEO",
+      "start_year": 2021,
+      "end_year": 2024
+     },
+     {
+      "company": "Bank of Baroda",
+      "title": "Executive Director",
+      "start_year": 2018,
+      "end_year": 2021
+     },
+     {
+      "company": "Allahabad Bank",
+      "title": "Chief Financial Officer and Chief Risk Officer",
+      "start_year": null,
+      "end_year": null
+     }
+    ],
+    "education": []
+   }
+  ],
   "106886667": [
    {
     "name": "Gourab Roy",
@@ -6116,42 +6003,6 @@
     "role": "Deputy Managing Director",
     "direction": "outgoing",
     "effective_date": "2026-12-31",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106818777": [
-   {
-    "name": "Surojit Chatterjee",
-    "role": "Non-Executive Independent Director",
-    "direction": "outgoing",
-    "effective_date": "2026-10-16",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106818752": [
-   {
-    "name": "Surojit Chatterjee",
-    "role": "Non-Executive Independent Director",
-    "direction": "outgoing",
-    "effective_date": "2026-10-16",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106818726": [
-   {
-    "name": "Surojit Chatterjee",
-    "role": "Non-Executive Independent Director",
-    "direction": "outgoing",
-    "effective_date": "2026-10-16",
     "is_senior": true,
     "bio": null,
     "prior_roles": [],
