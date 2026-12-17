@@ -1,5 +1,29 @@
 {
  "announcements": {
+  "106889603": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 271500 securities pursuant to ESOP/ESPS at its meeting held on December 17, 2026"
+  },
+  "106889337": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 70,
+   "summary": "Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Centro Norte project."
+  },
+  "106889020": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Analyst(s)/Investor(s) meet"
+  },
+  "106888934": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Received a GST order from Ambala authority confirming a penalty of Rs. 10,56,269 with demand and interest."
+  },
   "106888913": {
    "category": "M&A",
    "category_source": "llm",
@@ -2951,60 +2975,6 @@
    "category_source": "llm",
    "materiality": 60,
    "summary": "L&T commenced initial pre-construction activities for the New Tashkent International Airport project in Uzbekistan."
-  },
-  "106821374": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106821354": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of audio recording of the call with media and of earnings call with analysts and investors on the financial results for quarter and six months ended September 30, 2026"
-  },
-  "106821332": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 50,
-   "summary": "Reliance Industries published newspaper advertisements regarding the proposed IPO of Jio Platforms Limited shareholder reservation."
-  },
-  "106821197": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Investor Presentation"
-  },
-  "106821168": {
-   "category": "management_change",
-   "category_source": "llm",
-   "materiality": 70,
-   "summary": "Mrs. Lily Vadera re-appointed as Independent Director for 3 years; Deputy MD Mr. Kaizad Bharucha requested cessation effective December 31, 2026."
-  },
-  "106821131": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved unaudited standalone and consolidated financial results for the quarter and six months ended September 30, 2026."
-  },
-  "106821125": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Submitted unaudited standalone and consolidated financial results for the quarter and six months ended September 30, 2026."
-  },
-  "106821121": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Presentation"
-  },
-  "106821066": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved unaudited standalone and consolidated financial results for the quarter and half-year ended September 30, 2026."
   }
  },
  "results": {
@@ -3830,124 +3800,6 @@
      "revenue": 0.0,
      "pbt": 0.0,
      "pat": -0.0
-    }
-   },
-   "source": "results filing"
-  },
-  "106821125": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": true,
-   "revenue_label": "Interest earned",
-   "ebitda_margin": null,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 55991.91,
-     "prev": 52240.85,
-     "year_ago": 48180.91,
-     "qoq": 7.2,
-     "yoy": 16.2,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": null,
-     "prev": null,
-     "year_ago": null,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 23191.75,
-     "prev": 21373.61,
-     "year_ago": 19126.33,
-     "qoq": 8.5,
-     "yoy": 21.3,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 16333.18,
-     "prev": 15440.06,
-     "year_ago": 13357.06,
-     "qoq": 5.8,
-     "yoy": 22.3,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "pat_basis",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": 0.3,
-     "pat": -6.1
-    }
-   },
-   "source": "results filing"
-  },
-  "106821066": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": true,
-   "revenue_label": "Interest earned",
-   "ebitda_margin": null,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 95131.63,
-     "prev": 90575.33,
-     "year_ago": 86993.84,
-     "qoq": 5.0,
-     "yoy": 9.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": null,
-     "prev": null,
-     "year_ago": null,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 28662.54,
-     "prev": 27193.16,
-     "year_ago": 26658.89,
-     "qoq": 5.4,
-     "yoy": 7.5,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 20700.03,
-     "prev": 19244.71,
-     "year_ago": 19610.67,
-     "qoq": 7.6,
-     "yoy": 5.6,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "pat_basis",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": -0.0,
-     "pat": -3.9
     }
    },
    "source": "results filing"
@@ -5935,40 +5787,6 @@
     "effective_date": "2027-02-01",
     "is_senior": true,
     "bio": "Prashant Verma is the Chief Information Security Officer of Bajaj Finance Ltd since February 1, 2024. He has around 21 years of full-time experience on Security Domain. He is CISSP and is co-author of couple of security books.",
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106821168": [
-   {
-    "name": "Lily Vadera",
-    "role": "Independent Director",
-    "direction": "reappointed",
-    "effective_date": "2026-11-26",
-    "is_senior": true,
-    "bio": "Mrs. Lily Vadera, has over 34 years of experience in Central banking. She is a M.A in International Relations. She retired as an Executive Director from the Reserve Bank of India (RBI) in October 2020.",
-    "prior_roles": [
-     {
-      "company": "Reserve Bank of India",
-      "title": "Executive Director",
-      "start_year": null,
-      "end_year": 2020
-     }
-    ],
-    "education": [
-     {
-      "school": "Reserve Bank of India",
-      "program": "M.A in International Relations"
-     }
-    ]
-   },
-   {
-    "name": "Kaizad Bharucha",
-    "role": "Deputy Managing Director",
-    "direction": "outgoing",
-    "effective_date": "2026-12-31",
-    "is_senior": true,
-    "bio": null,
     "prior_roles": [],
     "education": []
    }
