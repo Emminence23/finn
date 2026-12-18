@@ -1,5 +1,77 @@
 {
  "announcements": {
+  "106890660": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 37510  Shares"
+  },
+  "106890275": {
+   "category": "fund_raise",
+   "category_source": "llm",
+   "materiality": 35,
+   "summary": "Completed issuance of USD 60 million Senior Unsecured Floating Rate Notes under its Global Medium Term Note Programme."
+  },
+  "106890199": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "Allahabad High Court stayed the GST demand order of INR 703.66 crore received by subsidiary First Games Technology Private Limited."
+  },
+  "106890182": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 60,
+   "summary": "NCLT Cuttack Bench approved the scheme of amalgamation between Tata Steel Limited and Neelachal Ispat Nigam Limited."
+  },
+  "106890180": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "NCLT Cuttack Bench approved the scheme of amalgamation between Tata Steel Limited and Neelachal Ispat Nigam Limited."
+  },
+  "106890101": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Subscribed to 10,10,00,000 equity shares of Jio BlackRock Investment Advisers Private Limited for Rs. 101 crore on a rights basis."
+  },
+  "106889989": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "ESOP Trust purchased 183,263 equity shares through the secondary market between November 27, 2026, and December 17, 2026."
+  },
+  "106889981": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Newspaper advertisement for loss of share certificate(s)"
+  },
+  "106889850": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Announced a price increase of up to Rs. 35,000 across its passenger vehicles portfolio effective January 2027."
+  },
+  "106889822": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "IRDAI approved the re-classification of Prudential Corporation Holdings Limited from Promoter to Investor of ICICI Life Insurance Limited."
+  },
+  "106889766": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 1296876  Shares"
+  },
+  "106889757": {
+   "category": "management_change",
+   "category_source": "llm",
+   "materiality": 70,
+   "summary": "Announced the sad demise of Chairman Emeritus Shri A. M. Naik on December 16, 2026."
+  },
   "106889603": {
    "category": "unclassified",
    "category_source": "rules",
@@ -3806,6 +3878,37 @@
   }
  },
  "people": {
+  "106889757": [
+   {
+    "name": "A. M. Naik",
+    "role": "Chairman Emeritus",
+    "direction": "outgoing",
+    "effective_date": "2026-12-16",
+    "is_senior": true,
+    "bio": "Shri A. M. Naik joined the Company in 1965 and served as Chief Executive Officer and Managing Director, Chairman, and Chairman Emeritus.",
+    "prior_roles": [
+     {
+      "company": "Larsen & Toubro Limited",
+      "title": "Chief Executive Officer and Managing Director",
+      "start_year": 1999,
+      "end_year": null
+     },
+     {
+      "company": "Larsen & Toubro Limited",
+      "title": "Chairman",
+      "start_year": 2003,
+      "end_year": null
+     },
+     {
+      "company": "Larsen & Toubro Limited",
+      "title": "Chairman Emeritus",
+      "start_year": 2023,
+      "end_year": 2026
+     }
+    ],
+    "education": []
+   }
+  ],
   "106887661": [
    {
     "name": "Bharat Anand",
