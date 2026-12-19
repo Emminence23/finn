@@ -1,5 +1,17 @@
 [
  {
+  "id": "106891535",
+  "symbol": "RELIANCE",
+  "ts": "2026-12-18T23:15:05",
+  "exch_category": "Other Restructuring",
+  "subject": "This is to inform that Radisys Systems Equipment Trading (Shanghai) Co., Ltd. ( Radisys Shanghai ), a step-down subsidiary of the Company, had filed for voluntary dissolution and as per certificate received from China (Shanghai) Pilot Free Trade Zone Administration for Market Regulation, Radisys Shanghai stands dissolved effective December 16, 2026.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_18122026231440_SE18122026.pdf",
+  "company": "Reliance Industries Limited",
+  "isin": "INE002A01018",
+  "industry": "Refineries",
+  "has_xbrl": true
+ },
+ {
   "id": "106890660",
   "symbol": "ICICIBANK",
   "ts": "2026-12-18T10:58:30",
@@ -5973,126 +5985,6 @@
   "company": "Meesho Limited",
   "isin": "INE0VDM01015",
   "industry": null,
-  "has_xbrl": true
- },
- {
-  "id": "106822444",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-10-19T21:00:04",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Bajaj Finance Limited has informed the Exchange about Link of Recording",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026205822_Outcome_of_investor_call_-_Q2FY27.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106822208",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-10-19T17:57:20",
-  "exch_category": "Issue of Securities",
-  "subject": "Bajaj Finance Limited has informed the Exchange about issue of Securities",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026175355_Issue_of_Securities_19102026.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106822209",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-10-19T17:57:20",
-  "exch_category": "Change in Management",
-  "subject": "Bajaj Finance Limited has informed the Exchange about change in Management",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026175648_Change_in_SMT_Prashant_Verma_CISO_signed.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106822137",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-10-19T17:26:39",
-  "exch_category": "Investor Presentation",
-  "subject": "Bajaj Finance Limited has informed the Exchange about Investor Presentation",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026172612_SEIntimation_InvestorPPT_19102026.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106822125",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-10-19T17:20:38",
-  "exch_category": "Outcome of Board Meeting",
-  "subject": "Bajaj Finance Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_19102026172017_BMOutcome_19102026.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106822047",
-  "symbol": "POLYCAB",
-  "ts": "2026-10-19T16:39:28",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Polycab India Limited has informed the Exchange about Transcript",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_19102026163912_Intimation_of_Earnings_Call_Transcript.pdf",
-  "company": "Polycab India Limited",
-  "isin": "INE455K01017",
-  "industry": null,
-  "has_xbrl": true
- },
- {
-  "id": "106822031",
-  "symbol": "POLYCAB",
-  "ts": "2026-10-19T16:23:29",
-  "exch_category": "General Updates",
-  "subject": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_19102026162313_Intimationtostockexchange.pdf",
-  "company": "Polycab India Limited",
-  "isin": "INE455K01017",
-  "industry": null,
-  "has_xbrl": true
- },
- {
-  "id": "106822009",
-  "symbol": "TITAN",
-  "ts": "2026-10-19T16:11:44",
-  "exch_category": "General Updates",
-  "subject": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/TITAN_19102026161128_SECPRedemption16102026.pdf",
-  "company": "Titan Company Limited",
-  "isin": "INE280A01010",
-  "industry": "Gems Jewellery And Watches",
-  "has_xbrl": true
- },
- {
-  "id": "106821698",
-  "symbol": "TCS",
-  "ts": "2026-10-19T11:30:07",
-  "exch_category": "Updates",
-  "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - TCS BaNCS for Treasury marks its entry into Sri Lanka with Indian Bank'.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_19102026112258_PR_19Oct26_signed.pdf",
-  "company": "Tata Consultancy Services Limited",
-  "isin": "INE467B01029",
-  "industry": "Computers - Software",
-  "has_xbrl": true
- },
- {
-  "id": "106821513",
-  "symbol": "LT",
-  "ts": "2026-10-19T10:18:20",
-  "exch_category": "Bagging/Receiving of orders/contracts",
-  "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_19102026101805_PressRelease19102026.pdf",
-  "company": "Larsen & Toubro Limited",
-  "isin": "INE018A01030",
-  "industry": "Engineering",
   "has_xbrl": true
  }
 ]

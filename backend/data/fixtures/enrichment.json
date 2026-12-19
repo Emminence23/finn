@@ -1,5 +1,11 @@
 {
  "announcements": {
+  "106891535": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Step-down subsidiary Radisys Shanghai dissolved effective December 16, 2026, with nil turnover in 2025."
+  },
   "106890660": {
    "category": "unclassified",
    "category_source": "rules",
@@ -2987,66 +2993,6 @@
    "category_source": "rules",
    "materiality": 3,
    "summary": "Allotment of 344262  Shares"
-  },
-  "106822444": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106822209": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Bajaj Finance re-appointed Prashant Verma as Chief Information Security Officer effective February 1, 2027."
-  },
-  "106822208": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Bajaj Finance approved issuing 49,00,737 equity shares to its employee welfare trust under ESOP."
-  },
-  "106822137": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Investor Presentation"
-  },
-  "106822125": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Bajaj Finance approved standalone and consolidated financial results for the quarter ended September 30, 2026."
-  },
-  "106822047": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106822031": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Analyst(s)/Investor(s) meet"
-  },
-  "106822009": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Redemption of Commercial Paper"
-  },
-  "106821698": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 25,
-   "summary": "TCS announced TCS BaNCS for Treasury marked its entry into Sri Lanka with Indian Bank."
-  },
-  "106821513": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 60,
-   "summary": "L&T commenced initial pre-construction activities for the New Tashkent International Airport project in Uzbekistan."
   }
  },
  "results": {
@@ -3813,65 +3759,6 @@
      "revenue": 0.0,
      "pbt": 0.0,
      "pat": 0.0
-    }
-   },
-   "source": "results filing"
-  },
-  "106822125": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 71.0,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 24546.37,
-     "prev": 23165.45,
-     "year_ago": 19990.42,
-     "qoq": 6.0,
-     "yoy": 22.8,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 17430.55,
-     "prev": 16377.67,
-     "year_ago": 13874.83,
-     "qoq": 6.4,
-     "yoy": 25.6,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 8537.2,
-     "prev": 8149.0,
-     "year_ago": 6608.13,
-     "qoq": 4.8,
-     "yoy": 29.2,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 6366.57,
-     "prev": 6080.6,
-     "year_ago": 4947.76,
-     "qoq": 4.7,
-     "yoy": 28.7,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.0,
-     "pbt": 0.0,
-     "pat": -0.0
     }
    },
    "source": "results filing"
@@ -5880,18 +5767,6 @@
       "program": "Master of Business Administration (MBA) in Marketing"
      }
     ]
-   }
-  ],
-  "106822209": [
-   {
-    "name": "Prashant Verma",
-    "role": "Chief Information Security Officer",
-    "direction": "reappointed",
-    "effective_date": "2027-02-01",
-    "is_senior": true,
-    "bio": "Prashant Verma is the Chief Information Security Officer of Bajaj Finance Ltd since February 1, 2024. He has around 21 years of full-time experience on Security Domain. He is CISSP and is co-author of couple of security books.",
-    "prior_roles": [],
-    "education": []
    }
   ]
  }
