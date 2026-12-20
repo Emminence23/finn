@@ -6,6 +6,42 @@
    "materiality": 15,
    "summary": "Step-down subsidiary Radisys Shanghai dissolved effective December 16, 2026, with nil turnover in 2025."
   },
+  "106891379": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106891268": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "Published newspaper advertisement regarding loss of share certificates and issuance of duplicates."
+  },
+  "106891230": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Filed semi-annual report for the period of April 1, 2026 through September 30, 2026 with Kanto Regional Finance Bureau, Japan."
+  },
+  "106891228": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Newspaper Advertisement   Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015"
+  },
+  "106890972": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 547213  Shares"
+  },
+  "106890831": {
+   "category": "press_release",
+   "category_source": "llm",
+   "materiality": 15,
+   "summary": "Selected by MHADA as the technology implementation partner for the State Rental Housing Portal."
+  },
   "106890660": {
    "category": "unclassified",
    "category_source": "rules",
@@ -2987,12 +3023,6 @@
    "category_source": "llm",
    "materiality": 70,
    "summary": "L&T secured large orders in New Delhi and Andhra Pradesh for building construction projects."
-  },
-  "106822696": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 344262  Shares"
   }
  },
  "results": {

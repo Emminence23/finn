@@ -12,6 +12,78 @@
   "has_xbrl": true
  },
  {
+  "id": "106891379",
+  "symbol": "ETERNAL",
+  "ts": "2026-12-18T19:23:01",
+  "exch_category": "Trading Window",
+  "subject": "ETERNAL LIMITED has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_18122026192140_SignedInsiderTradingIntimationtostockexchangeDecember2026.pdf",
+  "company": "ETERNAL LIMITED",
+  "isin": "INE758T01015",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
+  "id": "106891268",
+  "symbol": "NESTLEIND",
+  "ts": "2026-12-18T18:11:01",
+  "exch_category": "Updates",
+  "subject": "Nestle India Limited has informed the Exchange regarding 'Newspaper advertisement   Public Notice regarding loss of share certificate(s) dated 18.12.2026'.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/NESTLEIND1_18122026180757_NewspaperAdvt18122026signed.pdf",
+  "company": "Nestle India Limited",
+  "isin": "INE239A01016",
+  "industry": "Food And Food Processing",
+  "has_xbrl": true
+ },
+ {
+  "id": "106891230",
+  "symbol": "ICICIBANK",
+  "ts": "2026-12-18T17:52:51",
+  "exch_category": "Updates",
+  "subject": "ICICI Bank Limited has informed the Exchange regarding ''Filing of  Semi-Annual Report with Director of Kanto Regional Finance Bureau.''.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ICICI2022_18122026174851_NSEBSE_18122026.pdf",
+  "company": "ICICI Bank Limited",
+  "isin": "INE090A01013",
+  "industry": "Banks",
+  "has_xbrl": true
+ },
+ {
+  "id": "106891228",
+  "symbol": "TATASTEEL",
+  "ts": "2026-12-18T17:52:01",
+  "exch_category": "Copy of Newspaper Publication",
+  "subject": "Tata Steel Limited has informed the Exchange about Newspaper Advertisement   Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_18122026175129_Reg_30_Special_Window_Relodgement_18_Dec_2026.pdf",
+  "company": "Tata Steel Limited",
+  "isin": "INE081A01012",
+  "industry": "Steel And Steel Products",
+  "has_xbrl": true
+ },
+ {
+  "id": "106890972",
+  "symbol": "MEESHO",
+  "ts": "2026-12-18T15:26:27",
+  "exch_category": "ESOP/ESOS/ESPS",
+  "subject": "Meesho Limited has informed the Exchange regarding Allotment of 547213  Shares.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/MEESHO_18122026152615_MLIntimationAllotmentofESOPs18Dec2026.pdf",
+  "company": "Meesho Limited",
+  "isin": "INE0VDM01015",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
+  "id": "106890831",
+  "symbol": "TCS",
+  "ts": "2026-12-18T13:02:01",
+  "exch_category": "Updates",
+  "subject": "Tata Consultancy Services Limited has informed the Exchange regarding 'Press Release - MHADA and TCS to shape Maharashtra s rental housing future with AI and digital technology'.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_18122026130150_PR_18Dec26_Signed.pdf",
+  "company": "Tata Consultancy Services Limited",
+  "isin": "INE467B01029",
+  "industry": "Computers - Software",
+  "has_xbrl": true
+ },
+ {
   "id": "106890660",
   "symbol": "ICICIBANK",
   "ts": "2026-12-18T10:58:30",
@@ -5973,18 +6045,6 @@
   "company": "Larsen & Toubro Limited",
   "isin": "INE018A01030",
   "industry": "Engineering",
-  "has_xbrl": true
- },
- {
-  "id": "106822696",
-  "symbol": "MEESHO",
-  "ts": "2026-10-20T11:29:22",
-  "exch_category": "ESOP/ESOS/ESPS",
-  "subject": "Meesho Limited has informed the Exchange regarding Allotment of 344262  Shares.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/MEESHO_20102026112800_MLIntimationAllotmentofESOPs20102026.pdf",
-  "company": "Meesho Limited",
-  "isin": "INE0VDM01015",
-  "industry": null,
   "has_xbrl": true
  }
 ]
