@@ -1,5 +1,65 @@
 {
  "announcements": {
+  "106894940": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Received a GST order confirming a penalty of Rs. 33,46,875 plus demand and interest."
+  },
+  "106894823": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106894735": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106894455": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Approved incorporation of a wholly owned subsidiary for expanding financial services."
+  },
+  "106894453": {
+   "category": "credit_rating",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "India Ratings reaffirmed credit rating of IND AAA with a Stable Outlook/IND A1+."
+  },
+  "106894162": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Received a GST demand order under section 73 for financial year 2022-23."
+  },
+  "106894158": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Executed agreement to acquire the remaining 49 percent stake in L&T-MHI Power Boilers and Turbine Generators."
+  },
+  "106894091": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 25,
+   "summary": "Subscribed to 100 million equity shares aggregating Rs. 100 crore in Allianz Jio Reinsurance Limited."
+  },
+  "106894078": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 3089  Shares under Aarti Industries Limited PSOP 2022"
+  },
+  "106894019": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
   "106893404": {
    "category": "unclassified",
    "category_source": "rules",
@@ -2897,42 +2957,6 @@
    "category_source": "rules",
    "materiality": 15,
    "summary": "ICRA and CARE Ratings reaffirmed credit ratings on the bank's facilities and instruments."
-  },
-  "106827180": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106827050": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106826990": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Earnings call for Q2 and half year ended FY 2026-27"
-  },
-  "106826781": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript of the call with media and of earnings call with analysts and investors on the financial results for the quarter and six months ended September 30, 2026"
-  },
-  "106826278": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106826247": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Analyst(s)/Investor(s) meet"
   }
  },
  "results": {
