@@ -1,5 +1,83 @@
 {
  "announcements": {
+  "106896773": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106896747": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 242242  Shares"
+  },
+  "106896561": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of 193568  Shares"
+  },
+  "106896469": {
+   "category": "M&A",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "NCLT Cuttack approved the amalgamation of Neelachal Ispat Nigam Limited into Tata Steel Limited."
+  },
+  "106896460": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 30,
+   "summary": "NCLT Cuttack approved the amalgamation of Neelachal Ispat Nigam Limited into Tata Steel Limited."
+  },
+  "106895948": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "Network18 Media & Investments became a direct subsidiary of Reliance Industries following an inter-se promoter share transfer."
+  },
+  "106895914": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "SES ESG Research assigned an ESG rating of 69.5 to Eternal Limited for financial year 2026."
+  },
+  "106895863": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106895764": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106895502": {
+   "category": "dividend",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Record date for the purpose of third interim Dividend  is 16-Jan-2027"
+  },
+  "106895359": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106895349": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication"
+  },
+  "106895173": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "West Bengal GST authority raised a tax, interest, and penalty demand of 17.16 crore rupees against ICICI Bank."
+  },
   "106894940": {
    "category": "litigation",
    "category_source": "rules",
@@ -2939,24 +3017,6 @@
    "category_source": "rules",
    "materiality": 15,
    "summary": "Senior management changes involving superannuation of one executive director and appointment of two general managers."
-  },
-  "106827787": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Grant of 1302379  Options"
-  },
-  "106827783": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "Jio Platforms finalized IPO issue price at 1,119 per share and filed prospectus with Registrar of Companies."
-  },
-  "106827467": {
-   "category": "credit_rating",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "ICRA and CARE Ratings reaffirmed credit ratings on the bank's facilities and instruments."
   }
  },
  "results": {
