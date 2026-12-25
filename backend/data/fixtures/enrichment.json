@@ -1,5 +1,53 @@
 {
  "announcements": {
+  "106898139": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106898135": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "Received tax order demanding INR 50.51 crores GST, INR 42.94 crores interest, and INR 5.05 crores penalty."
+  },
+  "106897916": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106897799": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Received GST order confirming penalty of INR 24,57,498 along with applicable demand and interest."
+  },
+  "106897459": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 20,
+   "summary": "Received tax adjudication order raising demand of INR 4,56,74,174 including interest and penalty for FY 2022-23."
+  },
+  "106897252": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company"
+  },
+  "106897221": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication"
+  },
+  "106897138": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
   "106896773": {
    "category": "unclassified",
    "category_source": "rules",
@@ -3011,12 +3059,6 @@
    "category_source": "rules",
    "materiality": 5,
    "summary": "Schedule of meet"
-  },
-  "106827797": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Senior management changes involving superannuation of one executive director and appointment of two general managers."
   }
  },
  "results": {
@@ -5665,62 +5707,6 @@
     "bio": null,
     "prior_roles": [],
     "education": []
-   }
-  ],
-  "106827797": [
-   {
-    "name": "Jitendra Das",
-    "role": "Executive Director (IS & IO)",
-    "direction": "outgoing",
-    "effective_date": "2026-10-24",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
-   },
-   {
-    "name": "Rajeeva Srivastava",
-    "role": "General Manager & Head (International Operations)",
-    "direction": "incoming",
-    "effective_date": "2026-10-25",
-    "is_senior": true,
-    "bio": "Has been appointed as the new Head of International Operations, New Delhi. He will report to Director (IS & P).",
-    "prior_roles": [
-     {
-      "company": "Bharat Heavy Electricals Limited",
-      "title": null,
-      "start_year": 1992,
-      "end_year": null
-     }
-    ],
-    "education": [
-     {
-      "school": "BHEL",
-      "program": "B. Tech (Chemical Engg)"
-     }
-    ]
-   },
-   {
-    "name": "Amit Gupta",
-    "role": "General Manager & Head (DABG), Industry Sector",
-    "direction": "incoming",
-    "effective_date": "2026-10-25",
-    "is_senior": true,
-    "bio": "Has been appointed as the new Head of Defence & Aerospace Business Group (DABG), Industry Sector, New Delhi. He will report to Director (IS & P).",
-    "prior_roles": [
-     {
-      "company": "Bharat Heavy Electricals Limited",
-      "title": null,
-      "start_year": 1992,
-      "end_year": null
-     }
-    ],
-    "education": [
-     {
-      "school": "BHEL",
-      "program": "BE (Electrical & Electronics), ME (Electrical Engg)"
-     }
-    ]
    }
   ]
  }

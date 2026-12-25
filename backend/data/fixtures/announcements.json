@@ -1,5 +1,101 @@
 [
  {
+  "id": "106898139",
+  "symbol": "AARTIIND",
+  "ts": "2026-12-25T10:38:32",
+  "exch_category": "Trading Window",
+  "subject": "Aarti Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/AARTIIND_25122026103743_AARTIIND_TradingWindow.pdf",
+  "company": "Aarti Industries Limited",
+  "isin": "INE769A01020",
+  "industry": "Chemicals - Speciality",
+  "has_xbrl": true
+ },
+ {
+  "id": "106898135",
+  "symbol": "ETERNAL",
+  "ts": "2026-12-25T10:24:57",
+  "exch_category": "General Updates",
+  "subject": "Eternal Limited has informed the exchange regarding the order received from Deputy Commissioner of State Tax, Pune, Maharashtra.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_25122026102247_EternaltaxDec2026signed.pdf",
+  "company": "ETERNAL LIMITED",
+  "isin": "INE758T01015",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
+  "id": "106897916",
+  "symbol": "PERSISTENT",
+  "ts": "2026-12-24T22:22:46",
+  "exch_category": "Trading Window",
+  "subject": "Persistent Systems Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_24122026222224_PSLIntimationofclosureoftradingwindowsigned.pdf",
+  "company": "Persistent Systems Limited",
+  "isin": "INE262H01013",
+  "industry": "Computers - Software",
+  "has_xbrl": true
+ },
+ {
+  "id": "106897799",
+  "symbol": "IDEA",
+  "ts": "2026-12-24T19:19:59",
+  "exch_category": "Action(s) taken or orders passed",
+  "subject": "Vodafone Idea Limited has informed the Exchange about the Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/IDEA_24122026191916_SEIntimationGSTPenalty24122026Signed.pdf",
+  "company": "Vodafone Idea Limited",
+  "isin": "INE669E01016",
+  "industry": "Telecommunication - Services",
+  "has_xbrl": true
+ },
+ {
+  "id": "106897459",
+  "symbol": "AARTIIND",
+  "ts": "2026-12-24T17:21:49",
+  "exch_category": "Action(s) initiated or orders passed",
+  "subject": "Aarti Industries Limited has informed the Exchange about order passed",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/AARTIIND_24122026171859_AARTIIND_30.pdf",
+  "company": "Aarti Industries Limited",
+  "isin": "INE769A01020",
+  "industry": "Chemicals - Speciality",
+  "has_xbrl": true
+ },
+ {
+  "id": "106897252",
+  "symbol": "ASIANPAINT",
+  "ts": "2026-12-24T16:09:24",
+  "exch_category": "Copy of Newspaper Publication",
+  "subject": "This is to inform that SEBI vide its Circular dated 30th January 2026, has decided to open a special window for a period of one year from 5th February 2026 to 4th February 2027 to facilitate transfer and dematerialisation of physical shares of the Company. Pursuant to the said Circular, please find attached copies of notice given to the investors of the Company.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24122026160748_SEIntimationSigned.pdf",
+  "company": "Asian Paints Limited",
+  "isin": "INE021A01018",
+  "industry": "Paints",
+  "has_xbrl": true
+ },
+ {
+  "id": "106897221",
+  "symbol": "MANAPPURAM",
+  "ts": "2026-12-24T16:00:15",
+  "exch_category": "Copy of Newspaper Publication",
+  "subject": "Manappuram Finance Limited has informed the Exchange about Copy of Newspaper Publication",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/MANAPPURAM_24122026155943_NI.pdf",
+  "company": "Manappuram Finance Limited",
+  "isin": "INE522D01027",
+  "industry": "Finance",
+  "has_xbrl": true
+ },
+ {
+  "id": "106897138",
+  "symbol": "IDEA",
+  "ts": "2026-12-24T15:33:22",
+  "exch_category": "Trading Window",
+  "subject": "Vodafone Idea Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/IDEA_24122026153250_SEIntimationClosureofTradingWindowDec26signed.pdf",
+  "company": "Vodafone Idea Limited",
+  "isin": "INE669E01016",
+  "industry": "Telecommunication - Services",
+  "has_xbrl": true
+ },
+ {
   "id": "106896773",
   "symbol": "MANAPPURAM",
   "ts": "2026-12-24T12:51:57",
@@ -6021,18 +6117,6 @@
   "company": "Aarti Industries Limited",
   "isin": "INE769A01020",
   "industry": "Chemicals - Speciality",
-  "has_xbrl": true
- },
- {
-  "id": "106827797",
-  "symbol": "BHEL",
-  "ts": "2026-10-25T09:46:04",
-  "exch_category": "Change in Management",
-  "subject": "Bharat Heavy Electricals Limited has informed the Exchange about change in Management",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BHEL_25102026094545_srmgt25102026.pdf",
-  "company": "Bharat Heavy Electricals Limited",
-  "isin": "INE257A01018",
-  "industry": "Electrical Equipment",
   "has_xbrl": true
  }
 ]
