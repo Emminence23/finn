@@ -1,5 +1,11 @@
 {
  "announcements": {
+  "106898375": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "GST authority passed an order confirming tax demand of Rs 4.79 crores and penalty of Rs 47.9 lakhs."
+  },
   "106898139": {
    "category": "unclassified",
    "category_source": "rules",
@@ -2957,108 +2963,6 @@
    "category_source": "llm",
    "materiality": 85,
    "summary": "Sashidhar Jagdishan vacated office as MD and CEO, and Anup Bagchi assumed charge effective October 27, 2026."
-  },
-  "106829445": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Allotted 7,683,981 equity shares via QIP at INR 5,550 per share, aggregating to INR 42,646.09 million."
-  },
-  "106829444": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Outcome of Committee Meeting held on October 26, 2026"
-  },
-  "106829304": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 2,
-   "summary": "Board meeting concluded."
-  },
-  "106829291": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Monitoring Agency Report for the quarter ended September 30, 2026"
-  },
-  "106829253": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 35,
-   "summary": "Board approved financial results and additional subsidiary investments of up to INR 500 Crores."
-  },
-  "106829252": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 35,
-   "summary": "Board approved financial results and additional subsidiary investments of up to INR 500 Crores."
-  },
-  "106829249": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Approved additional investments of up to INR 500 crores in Paytm Cloud Technologies and Paytm Singapore."
-  },
-  "106829242": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Approved unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106829218": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 70,
-   "summary": "Reported Q2 FY 2027 revenue up 28 percent YoY and EBITDA up 90 percent YoY."
-  },
-  "106829216": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Submitted financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106829182": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Allotment of 2,69,796 equity shares pursuant to exercise of stock options under One 97 Employees Stock Option Scheme 2019"
-  },
-  "106829176": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015- Grant of 1,93,072 Stock Options under One 97 Employees Stock Option Scheme 2019"
-  },
-  "106829106": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Outcome of Committee Meeting held on October 26, 2026"
-  },
-  "106829096": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
-  },
-  "106828646": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of Analysts/Institutional Investors meet"
-  },
-  "106828257": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
-  },
-  "106828228": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
   }
  },
  "results": {
@@ -3766,65 +3670,6 @@
      "revenue": -0.0,
      "pbt": 0.0,
      "pat": -0.6
-    }
-   },
-   "source": "results filing"
-  },
-  "106829216": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": null,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 2648.0,
-     "prev": 2448.0,
-     "year_ago": 2061.0,
-     "qoq": 8.2,
-     "yoy": 28.5,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": null,
-     "prev": null,
-     "year_ago": null,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 292.0,
-     "prev": 247.0,
-     "year_ago": 30.0,
-     "qoq": 18.2,
-     "yoy": 873.3,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 225.0,
-     "prev": 220.0,
-     "year_ago": 21.0,
-     "qoq": 2.3,
-     "yoy": 971.4,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.0,
-     "pbt": 0.0,
-     "pat": 0.0
     }
    },
    "source": "results filing"
