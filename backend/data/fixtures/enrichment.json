@@ -2879,90 +2879,6 @@
    "category_source": "rules",
    "materiality": 15,
    "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Audio/Video recording of the Earnings Conference Call dated October 27, 2026"
-  },
-  "106831153": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106831152": {
-   "category": "fund_raise",
-   "category_source": "llm",
-   "materiality": 75,
-   "summary": "Jio Platforms Limited completed IPO share allotment and trading of equity shares commences on October 28, 2026."
-  },
-  "106830931": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "The meeting of the Board of Directors of the Company is scheduled on October 30, 2026, inter alia, to consider and approve a. the standalone and consolidated unaudited financial results of the Company for the quarter and half year ended September 30, 2026; and b. raising of funds by way of issuance of listed, secured / unsecured, redeemable non-convertible debentures on private placement basis, in one or more tranches. The Company will hold an analyst meet, post the Board Meeting, to discuss the financial results for the quarter and half year ended September 30, 2026"
-  },
-  "106830897": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Analyst(s)/Investor(s) meet"
-  },
-  "106830830": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Certificate under SEBI (Depositories and Participants) Regulations, 2018"
-  },
-  "106830809": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "'Analyst Presentation.- Q2 / H1 FY27'"
-  },
-  "106830479": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved consolidated and standalone unaudited financial results for the quarter and half-year ended September 30, 2026."
-  },
-  "106830405": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Eternal Limited has filed with exchange transcript of earnings conference call conducted on October 21, 2026"
-  },
-  "106830321": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 10,
-   "summary": "Published newspaper clippings of financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106830301": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Amended and updated the Code of Practices and Procedures for Fair Disclosure of Unpublished Price Sensitive Information."
-  },
-  "106829991": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 21098 securities pursuant to ESOP/ESPS at its meeting held on October 27, 2026"
-  },
-  "106829696": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 1063398  Shares"
-  },
-  "106829683": {
-   "category": "capex",
-   "category_source": "llm",
-   "materiality": 70,
-   "summary": "Secured major Design & Build orders for Dhaka Metro Line 1 track, electrical, and signalling systems."
-  },
-  "106829496": {
-   "category": "management_change",
-   "category_source": "llm",
-   "materiality": 85,
-   "summary": "Sashidhar Jagdishan vacated office as MD and CEO, and Anup Bagchi assumed charge effective October 27, 2026."
   }
  },
  "results": {
@@ -3611,65 +3527,6 @@
      "revenue": -0.0,
      "pbt": -0.2,
      "pat": -0.3
-    }
-   },
-   "source": "results filing"
-  },
-  "106830479": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 8.7,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 78749.94,
-     "prev": 67941.74,
-     "year_ago": 67983.53,
-     "qoq": 15.9,
-     "yoy": 15.8,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 6844.65,
-     "prev": 6116.48,
-     "year_ago": 6806.41,
-     "qoq": 11.9,
-     "yoy": 0.6,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 7641.06,
-     "prev": 6922.26,
-     "year_ago": 6336.11,
-     "qoq": 10.4,
-     "yoy": 20.6,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 5915.15,
-     "prev": 4982.85,
-     "year_ago": 4687.09,
-     "qoq": 18.7,
-     "yoy": 26.2,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": 0.0,
-     "pat": -0.6
     }
    },
    "source": "results filing"
@@ -5530,28 +5387,6 @@
       "program": "B.Sc. in Mathematics with Economics Honours"
      }
     ]
-   }
-  ],
-  "106829496": [
-   {
-    "name": "Sashidhar Jagdishan",
-    "role": "Managing Director and Chief Executive Officer",
-    "direction": "outgoing",
-    "effective_date": "2026-10-26",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
-   },
-   {
-    "name": "Anup Bagchi",
-    "role": "Managing Director and Chief Executive Officer",
-    "direction": "incoming",
-    "effective_date": "2026-10-27",
-    "is_senior": true,
-    "bio": null,
-    "prior_roles": [],
-    "education": []
    }
   ]
  }
