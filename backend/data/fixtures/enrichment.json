@@ -1,5 +1,23 @@
 {
  "announcements": {
+  "106899830": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Ms. Avani Davda commenced her second term as Non-Executive Independent Director for five consecutive years."
+  },
+  "106899796": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Received a GST order from Jharkhand authority confirming a penalty of Rs. 1,21,07,221 plus demand and interest."
+  },
+  "106899226": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 40,
+   "summary": "Vyoma.AI unveiled LTN Compute with NVIDIA to establish a gigawatt-scale AI factory in India."
+  },
   "106898375": {
    "category": "litigation",
    "category_source": "rules",
@@ -2783,102 +2801,6 @@
    "category_source": "rules",
    "materiality": 20,
    "summary": "Step-down subsidiary Hamleys Franchising Limited faces voluntary strike-off and dissolution by the UK Registrar of Companies."
-  },
-  "106833314": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106833190": {
-   "category": "M&A",
-   "category_source": "llm",
-   "materiality": 50,
-   "summary": "Approved incorporating a wholly owned subsidiary and investing up to Rs. 400 crores in Meesho Payments Private Limited."
-  },
-  "106833097": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106832859": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Monitoring Agency Report for Quarter ended September 30, 2026"
-  },
-  "106832611": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Analyst(s)/Investor(s) meet"
-  },
-  "106832576": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Uploaded key performance indicators for the quarter ended September 30, 2026 to the company website."
-  },
-  "106832541": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Copy of Newspaper Publication"
-  },
-  "106832530": {
-   "category": "press_release",
-   "category_source": "llm",
-   "materiality": 60,
-   "summary": "Reported 23% YoY NMV growth and narrower net losses in Q2 FY27 financial results press release."
-  },
-  "106832511": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 65,
-   "summary": "Released Q2 FY27 shareholder letter showing 23% YoY NMV growth to Rs. 12,911 crores."
-  },
-  "106832476": {
-   "category": "management_change",
-   "category_source": "llm",
-   "materiality": 60,
-   "summary": "Approved Q2 FY27 financial results and appointed Sudhir Ganesh Sitapati as a Non-Executive Independent Director."
-  },
-  "106832468": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 65,
-   "summary": "Appointed Sudhir Ganesh Sitapati as a Non-Executive Independent Director for five years from October 28, 2026."
-  },
-  "106832460": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Approved standalone and consolidated unaudited financial results for the quarter and six-month period ended September 30, 2026."
-  },
-  "106832455": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Submitted standalone and consolidated unaudited financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106831940": {
-   "category": "M&A",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Incorporated a wholly owned subsidiary, Titan Company Canada Inc., with a share capital of 5,000 Canadian Dollars."
-  },
-  "106831536": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 70,
-   "summary": "NCLAT directed MSCI not to delist Polycab India Limited from the MSCI Index till order pronouncement."
-  },
-  "106831289": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Audio/Video recording of the Earnings Conference Call dated October 27, 2026"
   }
  },
  "results": {
@@ -3471,68 +3393,30 @@
     }
    },
    "source": "results filing"
-  },
-  "106832455": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": -5.5,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 4131.58,
-     "prev": 3712.81,
-     "year_ago": 3073.67,
-     "qoq": 11.3,
-     "yoy": 34.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": -229.16,
-     "prev": -224.64,
-     "year_ago": -501.2,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": "loss widened",
-     "yoy_note": "loss narrowed"
-    },
-    {
-     "metric": "pbt",
-     "value": -123.27,
-     "prev": -132.84,
-     "year_ago": -330.5,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": "loss narrowed",
-     "yoy_note": "loss narrowed"
-    },
-    {
-     "metric": "pat",
-     "value": -132.45,
-     "prev": -132.84,
-     "year_ago": -411.36,
-     "qoq": null,
-     "yoy": null,
-     "qoq_note": "loss narrowed",
-     "yoy_note": "loss narrowed"
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": -0.2,
-     "pat": -0.3
-    }
-   },
-   "source": "results filing"
   }
  },
  "people": {
+  "106899830": [
+   {
+    "name": "Avani Davda",
+    "role": "Independent Director",
+    "direction": "reappointed",
+    "effective_date": "2026-12-28",
+    "is_senior": true,
+    "bio": "Ms. Davda is a distinguished business leader with broad experience across the consumer, retail and hospitality sectors. She is recognised for shaping premium brands, leading transformation and building differentiated consumer experiences at scale.",
+    "prior_roles": [],
+    "education": [
+     {
+      "school": "University of Mumbai",
+      "program": "Bachelor's degree in Commerce with Honours in Advertising and Media"
+     },
+     {
+      "school": "Narsee Monjee Institute of Management Studies, University of Mumbai",
+      "program": "Master of Management Studies"
+     }
+    ]
+   }
+  ],
   "106892562": [
    {
     "name": "Rajeev Kumar",
@@ -5353,40 +5237,6 @@
     "bio": "Mr. Sanjay D’Souza was one of the key architects of the Bank’s SME business, contributing significantly across both Credit and Business. Under his leadership, the Bank established a strong leadership position in this space.",
     "prior_roles": [],
     "education": []
-   }
-  ],
-  "106832476": [
-   {
-    "name": "Sudhir Ganesh Sitapati",
-    "role": "Non-Executive Independent Director",
-    "direction": "incoming",
-    "effective_date": "2026-10-28",
-    "is_senior": true,
-    "bio": "Mr. Sitapati is a business leader with over 25 years of experience in the FMCG and consumer goods industry, spanning sales, marketing, brand building and general management in India and international markets.",
-    "prior_roles": [
-     {
-      "company": "Godrej Consumer Products Limited",
-      "title": "Managing Director and Chief Executive Officer",
-      "start_year": 2021,
-      "end_year": 2026
-     },
-     {
-      "company": "Hindustan Unilever Limited",
-      "title": "Executive Director, Foods and Refreshments",
-      "start_year": null,
-      "end_year": null
-     }
-    ],
-    "education": [
-     {
-      "school": "Indian Institute of Management Ahmedabad",
-      "program": "Post Graduate Programme in Management"
-     },
-     {
-      "school": "St. Xavier’s College, Mumbai",
-      "program": "B.Sc. in Mathematics with Economics Honours"
-     }
-    ]
    }
   ]
  }
