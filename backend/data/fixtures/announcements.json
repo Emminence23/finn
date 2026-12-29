@@ -1,5 +1,41 @@
 [
  {
+  "id": "106902022",
+  "symbol": "ASIANPAINT",
+  "ts": "2026-12-29T13:41:11",
+  "exch_category": "Action(s) taken or orders passed",
+  "subject": "An order has been passed under section 73 of the Central Goods and Services Act 2017 and Integrated Goods and Services Act, 2017, imposing penalty",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29122026134034_Reg30IntimationPenaltyOrderHaryana_Signed.pdf",
+  "company": "Asian Paints Limited",
+  "isin": "INE021A01018",
+  "industry": "Paints",
+  "has_xbrl": true
+ },
+ {
+  "id": "106900455",
+  "symbol": "ITC",
+  "ts": "2026-12-28T16:49:29",
+  "exch_category": "Trading Window",
+  "subject": "ITC Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_28122026164917_SEIntimation.pdf",
+  "company": "ITC Limited",
+  "isin": "INE154A01025",
+  "industry": "Cigarettes",
+  "has_xbrl": true
+ },
+ {
+  "id": "106900229",
+  "symbol": "POLYCAB",
+  "ts": "2026-12-28T16:08:14",
+  "exch_category": "Trading Window",
+  "subject": "Polycab India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_28122026160632_Intimation_Trading_Window_Closure.pdf",
+  "company": "Polycab India Limited",
+  "isin": "INE455K01017",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
   "id": "106899830",
   "symbol": "PERSISTENT",
   "ts": "2026-12-28T13:37:33",
@@ -5481,126 +5517,6 @@
   "company": "ICICI Bank Limited",
   "isin": "INE090A01013",
   "industry": "Banks",
-  "has_xbrl": true
- },
- {
-  "id": "106835385",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T21:18:39",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Asian Paints Limited has informed the Exchange about Link of Recording",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026211830_SE_intimation__Audio_Recording_Q2FY26-27signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106835372",
-  "symbol": "MEESHO",
-  "ts": "2026-10-29T21:07:10",
-  "exch_category": "Copy of Newspaper Publication",
-  "subject": "Meesho Limited has informed the Exchange about Copy of Newspaper Publication",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/MEESHO_29102026210642_MLnewspaperintimationUFR.pdf",
-  "company": "Meesho Limited",
-  "isin": "INE0VDM01015",
-  "industry": null,
-  "has_xbrl": true
- },
- {
-  "id": "106834553",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T16:45:56",
-  "exch_category": "Investor Presentation",
-  "subject": "Asian Paints Limited has informed the Exchange about Investor Presentation",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026164544_SEIntimation_Investor_Presentation_Q2FY26-27pdfsigned.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106834154",
-  "symbol": "BHEL",
-  "ts": "2026-10-29T14:42:36",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Bharat Heavy Electricals Limited has informed the Exchange about Schedule of meet",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BHEL_29102026144219_investormeet04112026.pdf",
-  "company": "Bharat Heavy Electricals Limited",
-  "isin": "INE257A01018",
-  "industry": "Electrical Equipment",
-  "has_xbrl": true
- },
- {
-  "id": "106834102",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T14:14:43",
-  "exch_category": "Press Release",
-  "subject": "Please find enclosed the Press Release on the performance of the Company for the quarter and half year ended 30th September 2026.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141409_OutcomeofBM29102026signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106834098",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T14:12:34",
-  "exch_category": "Updates",
-  "subject": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141215_OutcomeofBM29102026signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106834096",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T14:10:22",
-  "exch_category": "Outcome of Board Meeting",
-  "subject": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106834090",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T14:08:00",
-  "exch_category": "Dividend",
-  "subject": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140642_OutcomeofBM29102026signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106834087",
-  "symbol": "ASIANPAINT",
-  "ts": "2026-10-29T14:04:43",
-  "exch_category": "Outcome of Board Meeting",
-  "subject": "Asian Paints Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140213_OutcomeofBM29102026signed.pdf",
-  "company": "Asian Paints Limited",
-  "isin": "INE021A01018",
-  "industry": "Paints",
-  "has_xbrl": true
- },
- {
-  "id": "106833561",
-  "symbol": "RELIANCE",
-  "ts": "2026-10-29T08:55:40",
-  "exch_category": "Other Restructuring",
-  "subject": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015   Voluntary strike off of Hamleys (Franchising) Limited",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-  "company": "Reliance Industries Limited",
-  "isin": "INE002A01018",
-  "industry": "Refineries",
   "has_xbrl": true
  }
 ]
