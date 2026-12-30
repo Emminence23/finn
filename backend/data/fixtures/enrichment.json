@@ -1,5 +1,71 @@
 {
  "announcements": {
+  "106903645": {
+   "category": "fund_raise",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Allotted 1,12,000 Secured Redeemable Non-Convertible Debentures aggregating to Rs. 1,120 crore on private placement."
+  },
+  "106903634": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Subsidiary Jio Payments Bank reported a vendor cyber incident involving Rs. 3.63 crore, which was contained within 32 minutes."
+  },
+  "106903009": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 35,
+   "summary": "Received a GST demand and penalty order of Rs. 15.44 crore each for the period April 2022 to March 2023."
+  },
+  "106902986": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 55,
+   "summary": "IRDAI granted a certificate of registration to joint venture Jio Allianz General Insurance Limited to commence general insurance business."
+  },
+  "106902966": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Copy of Newspaper Publication"
+  },
+  "106902667": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Newspaper clippings Special Window for transfer and dematerialisation (demat) of physical shares: The newspaper clippings of the advertisement on the captioned subject published today i.e., December 29, 2026 in the newspapers viz., The Indian Express (English), Financial Express (English), Loksatta (Marathi) and Jansatta (Hindi) are enclosed for information and records"
+  },
+  "106902605": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Exchange sought clarification on a news item regarding a cyber fraud incident at a subsidiary."
+  },
+  "106902491": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106902272": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106902054": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106902049": {
+   "category": "postal_ballot",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Voting results"
+  },
   "106902022": {
    "category": "litigation",
    "category_source": "rules",
@@ -2669,96 +2735,6 @@
    "category_source": "rules",
    "materiality": 10,
    "summary": "Published newspaper advertisement of unaudited financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106837631": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "The publications sensitizing the concerned stakeholder(s) regarding the Special Window for Re-lodgement of Transfer deeds of Physical Shares"
-  },
-  "106837413": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Investor Presentation"
-  },
-  "106837406": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Reported Q2 FY27 consolidated revenue of Rs. 362,268 crore, EBITDA of Rs. 62,409 crore, and PAT of Rs. 29,550 crore."
-  },
-  "106837395": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved Q2 FY27 financial results and authorized issuance of non-convertible debentures up to Rs. 15,000 crore."
-  },
-  "106837394": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved Q2 FY27 financial results and authorized issuance of non-convertible debentures up to Rs. 15,000 crore."
-  },
-  "106837390": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Transcript of the earnings conference call conducted on October 27, 2026"
-  },
-  "106837345": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Reported Q2 FY27 revenue growth and highest ever quarterly EBITDA of Rs. 418 crore driven by higher volumes."
-  },
-  "106837253": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 85,
-   "summary": "Approved standalone and consolidated financial results for the quarter and half year ended September 30, 2026."
-  },
-  "106837214": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet"
-  },
-  "106837169": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Schedule of meet for 2QFY27 Earnings Discussion"
-  },
-  "106836343": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 65,
-   "summary": "Allotted 2,06,950 secured redeemable non-convertible debentures aggregating to Rs. 2,069.501 crore on private placement basis."
-  },
-  "106836184": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 4675598  Shares"
-  },
-  "106836029": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 70,
-   "summary": "NCLAT allowed appeal and set aside NCLT Ahmedabad bench order dated October 7, 2026."
-  },
-  "106835838": {
-   "category": "fund_raise",
-   "category_source": "rules",
-   "materiality": 75,
-   "summary": "Allotted 25,00,00,000 equity shares upon conversion of warrants to promoter group entities, raising shareholding to 50.98%."
-  },
-  "106835822": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 109039  Shares"
   }
  },
  "results": {
@@ -3171,124 +3147,6 @@
      "revenue": 50.9,
      "pbt": -0.0,
      "pat": 0.0
-    }
-   },
-   "source": "results filing"
-  },
-  "106837395": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 17.0,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 332861.0,
-     "prev": 311850.0,
-     "year_ago": 258898.0,
-     "qoq": 6.7,
-     "yoy": 28.6,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 56616.0,
-     "prev": 47517.0,
-     "year_ago": 45885.0,
-     "qoq": 19.1,
-     "yoy": 23.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 38613.0,
-     "prev": 30630.0,
-     "year_ago": 29124.0,
-     "qoq": 26.1,
-     "yoy": 32.6,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 29550.0,
-     "prev": 23196.0,
-     "year_ago": 22092.0,
-     "qoq": 27.4,
-     "yoy": 33.8,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": 0.7,
-     "pbt": 0.0,
-     "pat": 0.0
-    }
-   },
-   "source": "results filing"
-  },
-  "106837253": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 11.2,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 3668.0,
-     "prev": 2387.0,
-     "year_ago": 2100.0,
-     "qoq": 53.7,
-     "yoy": 74.7,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 410.0,
-     "prev": 384.0,
-     "year_ago": 313.0,
-     "qoq": 6.8,
-     "yoy": 31.0,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 204.0,
-     "prev": 180.0,
-     "year_ago": 93.0,
-     "qoq": 13.3,
-     "yoy": 119.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 169.0,
-     "prev": 155.0,
-     "year_ago": 106.0,
-     "qoq": 9.0,
-     "yoy": 59.4,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "match",
-    "diffs": {
-     "revenue": -0.0,
-     "pbt": 0.0,
-     "pat": 0.6
     }
    },
    "source": "results filing"
