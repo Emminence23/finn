@@ -1,5 +1,65 @@
 {
  "announcements": {
+  "106905417": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 20,
+   "summary": "Eternal received GST demand orders totaling INR 23.96 crore plus interest and penalties for FY 2022-23."
+  },
+  "106905168": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106904587": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Dabur received a GST order from the Deputy Commissioner of State Tax, Bengaluru."
+  },
+  "106904506": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Schedule of meet"
+  },
+  "106904295": {
+   "category": "capex",
+   "category_source": "llm",
+   "materiality": 60,
+   "summary": "BHEL secured a Limited Notice to Proceed from OPGCL for the IB Thermal Power Station Stage-III."
+  },
+  "106904260": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 25,
+   "summary": "Asian Paints received a tax order confirming a demand of Rs. 109.57 crore plus penalty for FY 2022-23."
+  },
+  "106904164": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 30,
+   "summary": "ICICI Bank received an order upholding a GST demand of Rs. 2.29 crore plus a penalty of Rs. 22.91 crore."
+  },
+  "106904069": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Asian Paints received a tax order confirming a demand of Rs. 1.22 crore plus interest and penalty for FY 2022-23."
+  },
+  "106904028": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Grant of Options"
+  },
+  "106904008": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Allotment of equity shares pursuant to exercise of ESOP"
+  },
   "106903645": {
    "category": "fund_raise",
    "category_source": "rules",
@@ -2705,36 +2765,6 @@
    "category_source": "llm",
    "materiality": 10,
    "summary": "Received an Order in Appeal confirming a GST penalty of Rs. 6,95,418."
-  },
-  "106838688": {
-   "category": "management_change",
-   "category_source": "rules",
-   "materiality": 40,
-   "summary": "Sanjay D'Souza superannuated as Group Head and Senior Management Personnel effective October 31, 2026."
-  },
-  "106838338": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Audio recording of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is available on the website of the Company"
-  },
-  "106837943": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Proceedings of Extraordinary General Meeting held on October 31, 2026"
-  },
-  "106837941": {
-   "category": "M&A",
-   "category_source": "llm",
-   "materiality": 30,
-   "summary": "Extended the estimated completion date for the business transfer and stake sale transactions to March 31, 2027."
-  },
-  "106837870": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 10,
-   "summary": "Published newspaper advertisement of unaudited financial results for the quarter and half year ended September 30, 2026."
   }
  },
  "results": {
@@ -4980,18 +5010,6 @@
     "effective_date": "2026-12-01",
     "is_senior": true,
     "bio": "Mr. Ankush Jain is a qualified Chartered Accountant and a qualified Company Secretary. He is currently serving as the Chief Financial Officer (CFO) of the Company and is designated as a Key Managerial Personnel (KMP) and Senior Management Personnel (SMP).",
-    "prior_roles": [],
-    "education": []
-   }
-  ],
-  "106838688": [
-   {
-    "name": "Sanjay D’Souza",
-    "role": "Group Head – Business Banking, Emerging & Micro Enterprises Group",
-    "direction": "outgoing",
-    "effective_date": "2026-10-31",
-    "is_senior": true,
-    "bio": "Mr. Sanjay D’Souza was one of the key architects of the Bank’s SME business, contributing significantly across both Credit and Business. Under his leadership, the Bank established a strong leadership position in this space.",
     "prior_roles": [],
     "education": []
    }
