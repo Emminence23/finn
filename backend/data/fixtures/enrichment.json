@@ -1,5 +1,89 @@
 {
  "announcements": {
+  "106906712": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Chief Sustainability Officer N E Sridhar will superannuate effective January 1, 2027."
+  },
+  "106906192": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Deputy Managing Director Kaizad Bharucha superannuated from the bank effective December 31, 2026."
+  },
+  "106906190": {
+   "category": "litigation",
+   "category_source": "llm",
+   "materiality": 25,
+   "summary": "Received a GST demand order of Rs 25.7 crore plus penalties from Chennai North Commissionerate."
+  },
+  "106906105": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 0,
+   "summary": "Published notices regarding a special window for re-lodgement of physical share transfer deeds."
+  },
+  "106906091": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Group Head of Operations Gourab Roy superannuated effective December 31, 2026."
+  },
+  "106905955": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Assigned an independent ESG rating of 69.6 for FY 2026 by SES ESG Research."
+  },
+  "106905913": {
+   "category": "investor_meetings",
+   "category_source": "rules",
+   "materiality": 5,
+   "summary": "Find enclosed communication with respect to the investor conference to be held on 19th January 2027, wherein the management will brief the investors on the performance of the Company for the quarter and nine months period ending 31st December 2026"
+  },
+  "106905910": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 20,
+   "summary": "Received a GST order from Telangana authorities confirming a penalty of Rs 20.03 crore."
+  },
+  "106905835": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Independent Director Mukesh Hari Butani completed his tenure; Romesh Sobti appointed Lead Independent Director."
+  },
+  "106905827": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 10,
+   "summary": "Independent Director Mukesh Hari Butani completed his tenure; Romesh Sobti appointed Lead Independent Director."
+  },
+  "106905821": {
+   "category": "M&A",
+   "category_source": "llm",
+   "materiality": 40,
+   "summary": "Transferred Data Center and Cloud Services Business to Vyoma for Rs 1,275 crore and sold LTNSPL stake for Rs 15.71 crore."
+  },
+  "106905773": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "The Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015"
+  },
+  "106905734": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Pursuant to Regulation 30 read with Para A Part A of Schedule III of the Listing Regulations, please find enclosed copies of notice given to the shareholders regarding transfer of equity shares to the IEPF Authority"
+  },
+  "106905627": {
+   "category": "litigation",
+   "category_source": "rules",
+   "materiality": 30,
+   "summary": "Received CGST order confirming a penalty of Rs. 2,15,79,634 plus demand and interest, which the company will challenge."
+  },
   "106905417": {
    "category": "litigation",
    "category_source": "llm",
@@ -2729,42 +2813,6 @@
    "category_source": "llm",
    "materiality": 60,
    "summary": "Secured orders for residential towers in Mumbai and Bengaluru and a commercial development in Hyderabad."
-  },
-  "106838897": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company"
-  },
-  "106838860": {
-   "category": "investor_meetings",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Presentation"
-  },
-  "106838803": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Grant of 2901 Options.under Meesho Limited - Employee Stock Option Plan 2024"
-  },
-  "106838802": {
-   "category": "unclassified",
-   "category_source": "rules",
-   "materiality": 3,
-   "summary": "Allotment of 2143590  Shares pursuant to exercise of ESOP"
-  },
-  "106838767": {
-   "category": "press_release",
-   "category_source": "rules",
-   "materiality": 50,
-   "summary": "Recorded total domestic and international sales of 75,426 units in October 2026, up 23% YoY."
-  },
-  "106838744": {
-   "category": "litigation",
-   "category_source": "llm",
-   "materiality": 10,
-   "summary": "Received an Order in Appeal confirming a GST penalty of Rs. 6,95,418."
   }
  },
  "results": {
@@ -3183,6 +3231,116 @@
   }
  },
  "people": {
+  "106906712": [
+   {
+    "name": "N E Sridhar",
+    "role": "Chief Sustainability Officer",
+    "direction": "outgoing",
+    "effective_date": "2027-01-01",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106906192": [
+   {
+    "name": "Kaizad Bharucha",
+    "role": "Deputy Managing Director",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Anup Bagchi",
+    "role": "Managing Director and Chief Executive Officer",
+    "direction": "reappointed",
+    "effective_date": null,
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "V. Srinivasa Rangan",
+    "role": "Executive Director",
+    "direction": "reappointed",
+    "effective_date": null,
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Puneet Sharma",
+    "role": "Chief Financial Officer",
+    "direction": "reappointed",
+    "effective_date": null,
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106906091": [
+   {
+    "name": "Gourab Roy",
+    "role": "Group Head – Operations, ATM and Administration",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": "Mr. Gourab Roy has superannuated from the services of the Bank with effect from the close of business hours on December 31, 2026 and has accordingly ceased to be the Group Head – Operations, ATM and Administration.",
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106905835": [
+   {
+    "name": "Mukesh Hari Butani",
+    "role": "Independent Director",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Romesh Sobti",
+    "role": "Lead Independent Director",
+    "direction": "incoming",
+    "effective_date": "2027-01-01",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
+  "106905827": [
+   {
+    "name": "Mukesh Hari Butani",
+    "role": "Independent Director",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   },
+   {
+    "name": "Romesh Sobti",
+    "role": "Lead Independent Director",
+    "direction": "incoming",
+    "effective_date": "2027-01-01",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
   "106899830": [
    {
     "name": "Avani Davda",
