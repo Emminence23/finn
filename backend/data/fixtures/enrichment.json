@@ -1,5 +1,23 @@
 {
  "announcements": {
+  "106907320": {
+   "category": "management_change",
+   "category_source": "rules",
+   "materiality": 15,
+   "summary": "Mr. R. Ganesan, Senior Vice President – L&T Construction, retired early effective December 31, 2026."
+  },
+  "106907186": {
+   "category": "unclassified",
+   "category_source": "rules",
+   "materiality": 3,
+   "summary": "Grant of stock options pursuant to approval of nomination and remuneration committee"
+  },
+  "106906929": {
+   "category": "press_release",
+   "category_source": "rules",
+   "materiality": 65,
+   "summary": "Tata Motors Passenger Vehicles reported CY26 sales of over 7.8 lakh units and Q3 FY27 sales of 1,98,295 units."
+  },
   "106906712": {
    "category": "management_change",
    "category_source": "rules",
@@ -2753,66 +2771,6 @@
    "category_source": "rules",
    "materiality": 30,
    "summary": "Meesho made an additional investment of 1,14,28,571 equity shares via rights issue in its wholly owned subsidiary, Meesho Payments Private Limited."
-  },
-  "106840525": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Proceedings of Extraordinary General Meeting held on November 02, 2026"
-  },
-  "106840382": {
-   "category": "M&A",
-   "category_source": "llm",
-   "materiality": 70,
-   "summary": "Board approved amalgamation of wholly-owned subsidiary Sproutlife Foods Private Limited with ITC Limited effective April 1, 2026."
-  },
-  "106840335": {
-   "category": "results",
-   "category_source": "llm",
-   "materiality": 80,
-   "summary": "Reported consolidated revenue up 19% YoY with FMCG revenue growth at a 14-quarter high for Q2 FY27."
-  },
-  "106840268": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Board approved unaudited standalone and consolidated financial results for the quarter and half-year ended September 30, 2026."
-  },
-  "106840252": {
-   "category": "results",
-   "category_source": "rules",
-   "materiality": 80,
-   "summary": "Board approved standalone and consolidated financial results for the quarter and six months ended September 30, 2026."
-  },
-  "106840137": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Transcript"
-  },
-  "106839567": {
-   "category": "earnings_call",
-   "category_source": "rules",
-   "materiality": 15,
-   "summary": "Link of Recording"
-  },
-  "106839452": {
-   "category": "litigation",
-   "category_source": "rules",
-   "materiality": 20,
-   "summary": "Received an order levying a financial disincentive of Rs. 89,16,000 from TRAI."
-  },
-  "106839085": {
-   "category": "agm_egm",
-   "category_source": "rules",
-   "materiality": 5,
-   "summary": "Voting results"
-  },
-  "106839016": {
-   "category": "capex",
-   "category_source": "llm",
-   "materiality": 60,
-   "summary": "Secured orders for residential towers in Mumbai and Bengaluru and a commercial development in Hyderabad."
   }
  },
  "results": {
@@ -3169,68 +3127,21 @@
     }
    },
    "source": "results filing"
-  },
-  "106840268": {
-   "period": "2026-09",
-   "basis": "consolidated",
-   "unit": "Rs crore",
-   "is_lender": false,
-   "revenue_label": "Revenue",
-   "ebitda_margin": 18.7,
-   "rows": [
-    {
-     "metric": "revenue",
-     "value": 30578.4,
-     "prev": 29523.3,
-     "year_ago": 21255.86,
-     "qoq": 3.6,
-     "yoy": 43.9,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "ebitda",
-     "value": 5716.13,
-     "prev": 5672.65,
-     "year_ago": 6849.13,
-     "qoq": 0.8,
-     "yoy": -16.5,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pbt",
-     "value": 5694.62,
-     "prev": 5860.85,
-     "year_ago": 6978.68,
-     "qoq": -2.8,
-     "yoy": -18.4,
-     "qoq_note": null,
-     "yoy_note": null
-    },
-    {
-     "metric": "pat",
-     "value": 4229.33,
-     "prev": 4508.79,
-     "year_ago": 5186.55,
-     "qoq": -6.2,
-     "yoy": -18.5,
-     "qoq_note": null,
-     "yoy_note": null
-    }
-   ],
-   "cross_check": {
-    "status": "differs",
-    "diffs": {
-     "revenue": 50.9,
-     "pbt": -0.0,
-     "pat": 0.0
-    }
-   },
-   "source": "results filing"
   }
  },
  "people": {
+  "106907320": [
+   {
+    "name": "R. Ganesan",
+    "role": "Senior Vice President – L&T Construction",
+    "direction": "outgoing",
+    "effective_date": "2026-12-31",
+    "is_senior": true,
+    "bio": null,
+    "prior_roles": [],
+    "education": []
+   }
+  ],
   "106906712": [
    {
     "name": "N E Sridhar",

@@ -1,5 +1,41 @@
 [
  {
+  "id": "106907320",
+  "symbol": "LT",
+  "ts": "2027-01-02T11:43:38",
+  "exch_category": "Change in Management",
+  "subject": "Larsen & Toubro Limited has informed the Exchange about change in Management",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02012027114257_IntimationCessationSMRGanesan020127.pdf",
+  "company": "Larsen & Toubro Limited",
+  "isin": "INE018A01030",
+  "industry": "Engineering",
+  "has_xbrl": true
+ },
+ {
+  "id": "106907186",
+  "symbol": "ETERNAL",
+  "ts": "2027-01-01T19:01:10",
+  "exch_category": "ESOP/ESOS/ESPS",
+  "subject": "Eternal Limited has informed the exchange regarding grant of stock options pursuant to approval of nomination and remuneration committee.",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01012027185810_EternalESOPGrantssigned.pdf",
+  "company": "ETERNAL LIMITED",
+  "isin": "INE758T01015",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
+  "id": "106906929",
+  "symbol": "TMPV",
+  "ts": "2027-01-01T14:48:50",
+  "exch_category": "Press Release",
+  "subject": "Tata Motors Passenger Vehicles Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Tata Motors Passenger Vehicles Limited (formerly Tata Motors Limited) total sales for CY26, Q3 FY27 and December 2026\".",
+  "pdf_url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_01012027144732_NSEBSESalesRelease.pdf",
+  "company": "Tata Motors Passenger Vehicles Limited",
+  "isin": "INE155A01022",
+  "industry": null,
+  "has_xbrl": true
+ },
+ {
   "id": "106906712",
   "symbol": "TITAN",
   "ts": "2027-01-01T11:19:33",
@@ -5505,126 +5541,6 @@
   "company": "Meesho Limited",
   "isin": "INE0VDM01015",
   "industry": null,
-  "has_xbrl": true
- },
- {
-  "id": "106840525",
-  "symbol": "BAJFINANCE",
-  "ts": "2026-11-02T19:31:06",
-  "exch_category": "Shareholders meeting",
-  "subject": "Bajaj Finance Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on November 02, 2026",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02112026193032_BFLEGMProceedings.pdf",
-  "company": "Bajaj Finance Limited",
-  "isin": "INE296A01016",
-  "industry": "Finance",
-  "has_xbrl": true
- },
- {
-  "id": "106840382",
-  "symbol": "ITC",
-  "ts": "2026-11-02T18:45:24",
-  "exch_category": "Amalgamation/Merger",
-  "subject": "ITC Limited has informed the Exchange about Amalgamation/Merger",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026184512_SE_Sproutlife_.pdf",
-  "company": "ITC Limited",
-  "isin": "INE154A01025",
-  "industry": "Cigarettes",
-  "has_xbrl": true
- },
- {
-  "id": "106840335",
-  "symbol": "ITC",
-  "ts": "2026-11-02T18:32:13",
-  "exch_category": "General Updates",
-  "subject": "ITC Limited has informed the Exchange about Media Statement and Presentation",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026183159_SE_Media_.pdf",
-  "company": "ITC Limited",
-  "isin": "INE154A01025",
-  "industry": "Cigarettes",
-  "has_xbrl": true
- },
- {
-  "id": "106840268",
-  "symbol": "ITC",
-  "ts": "2026-11-02T18:20:16",
-  "exch_category": "Outcome of Board Meeting",
-  "subject": "ITC Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181912_SE_Results_.pdf",
-  "company": "ITC Limited",
-  "isin": "INE154A01025",
-  "industry": "Cigarettes",
-  "has_xbrl": true
- },
- {
-  "id": "106840252",
-  "symbol": "ITC",
-  "ts": "2026-11-02T18:15:57",
-  "exch_category": "Outcome of Board Meeting",
-  "subject": "ITC Limited has informed the Exchange regarding  Board meeting held on November 02, 2026.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181547_SE_Results_.pdf",
-  "company": "ITC Limited",
-  "isin": "INE154A01025",
-  "industry": "Cigarettes",
-  "has_xbrl": true
- },
- {
-  "id": "106840137",
-  "symbol": "LT",
-  "ts": "2026-11-02T17:56:36",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Larsen & Toubro Limited has informed the Exchange about Transcript",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02112026175603_TranscriptSep2026.pdf",
-  "company": "Larsen & Toubro Limited",
-  "isin": "INE018A01030",
-  "industry": "Engineering",
-  "has_xbrl": true
- },
- {
-  "id": "106839567",
-  "symbol": "AARTIIND",
-  "ts": "2026-11-02T15:16:59",
-  "exch_category": "Analysts/Institutional Investor Meet/Con. Call Updates",
-  "subject": "Aarti Industries Limited has informed the Exchange about Link of Recording",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/AARTIIND_02112026151633_AARTIIND_Recording.pdf",
-  "company": "Aarti Industries Limited",
-  "isin": "INE769A01020",
-  "industry": "Chemicals - Speciality",
-  "has_xbrl": true
- },
- {
-  "id": "106839452",
-  "symbol": "IDEA",
-  "ts": "2026-11-02T14:13:38",
-  "exch_category": "Action(s) taken or orders passed",
-  "subject": "Vodafone Idea Limited has informed the Exchange about the Disclosure under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/IDEA_02112026141129_SEDisclosureTRAIfinancialdisincentive02112026signed.pdf",
-  "company": "Vodafone Idea Limited",
-  "isin": "INE669E01016",
-  "industry": "Telecommunication - Services",
-  "has_xbrl": true
- },
- {
-  "id": "106839085",
-  "symbol": "AARTIIND",
-  "ts": "2026-11-02T11:05:25",
-  "exch_category": "Shareholders meeting",
-  "subject": "Aarti Industries Limited has submitted the Exchange a copy Srutinizers report of  Extraordinary General Meeting held on October 31, 2026. Further, the company has informed the Exchange regarding voting results.",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/AARTIIND_02112026110503_AARTIIND_44.pdf",
-  "company": "Aarti Industries Limited",
-  "isin": "INE769A01020",
-  "industry": "Chemicals - Speciality",
-  "has_xbrl": true
- },
- {
-  "id": "106839016",
-  "symbol": "LT",
-  "ts": "2026-11-02T10:18:49",
-  "exch_category": "Bagging/Receiving of orders/contracts",
-  "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-  "pdf_url": "https://nsearchives.nseindia.in/corporate/PAM_02112026101835_PressRelease02112026.pdf",
-  "company": "Larsen & Toubro Limited",
-  "isin": "INE018A01030",
-  "industry": "Engineering",
   "has_xbrl": true
  }
 ]
